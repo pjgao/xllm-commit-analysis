@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T07:10:10.034Z",
+  "generatedAt": "2026-12-14T07:15:37.669Z",
   "repo": {
     "id": "xllm",
     "name": "xllm",
@@ -8,27 +8,27 @@
     "ref": "main"
   },
   "summary": {
-    "commits": 2572,
+    "commits": 2588,
     "contributors": 137,
-    "additions": 1729198,
-    "deletions": 694840,
-    "filesChanged": 44171,
+    "additions": 1733802,
+    "deletions": 696426,
+    "filesChanged": 44369,
     "firstDate": "2025-08-23",
-    "latestDate": "2026-12-13",
+    "latestDate": "2026-12-14",
     "topAuthors": [
       {
         "name": "Tongxuan Liu",
-        "commits": 489,
-        "additions": 222287,
-        "deletions": 140292,
-        "files": 7984
+        "commits": 490,
+        "additions": 222360,
+        "deletions": 140407,
+        "files": 7999
       },
       {
         "name": "Xu Zhang",
-        "commits": 280,
-        "additions": 384311,
-        "deletions": 198807,
-        "files": 6018
+        "commits": 289,
+        "additions": 386981,
+        "deletions": 199951,
+        "files": 6138
       },
       {
         "name": "xllm-org",
@@ -104,11 +104,11 @@
     "topModules": [
       {
         "key": "Graph / Runtime",
-        "count": 875
+        "count": 878
       },
       {
         "key": "Inference Engine",
-        "count": 294
+        "count": 295
       },
       {
         "key": "Spec Decode",
@@ -116,19 +116,19 @@
       },
       {
         "key": "NPU Backend",
-        "count": 236
+        "count": 238
       },
       {
         "key": "Model Support",
-        "count": 195
+        "count": 199
+      },
+      {
+        "key": "Engineering",
+        "count": 121
       },
       {
         "key": "xllm/core",
         "count": 121
-      },
-      {
-        "key": "Engineering",
-        "count": 119
       },
       {
         "key": "Device Backend",
@@ -136,7 +136,7 @@
       },
       {
         "key": "tests/core",
-        "count": 59
+        "count": 63
       },
       {
         "key": "Testing",
@@ -154,7 +154,7 @@
     "typeBreakdown": [
       {
         "key": "feature",
-        "count": 706
+        "count": 712
       },
       {
         "key": "bugfix",
@@ -162,11 +162,11 @@
       },
       {
         "key": "refactor",
-        "count": 569
+        "count": 570
       },
       {
         "key": "performance",
-        "count": 451
+        "count": 457
       },
       {
         "key": "test",
@@ -178,7 +178,7 @@
       },
       {
         "key": "chore",
-        "count": 37
+        "count": 40
       },
       {
         "key": "docs",
@@ -567,7 +567,8 @@
     "2026-12-10",
     "2026-12-11",
     "2026-12-12",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-14"
   ],
   "dailySummaries": {
     "2026-06-24": {
@@ -1476,6 +1477,1625 @@
     }
   },
   "commits": [
+    {
+      "sha": "f08c264d72d2ee6934a559fdc2a1078f90a04ac0",
+      "parents": [
+        "bb90ccb21e23ef305a3e29766e614e17557431ec"
+      ],
+      "pr": "3091",
+      "date": "2026-12-14T14:42:50+08:00",
+      "dateKey": "2026-12-14",
+      "author": {
+        "name": "hswsplendid",
+        "email": "105725724+hswsplendid@users.noreply.github.com"
+      },
+      "title": "feat: enable MiniMax-H3 RainFusion on Ascend 910B2. (#3091)",
+      "type": "feature",
+      "module": "Graph / Runtime",
+      "additions": 166,
+      "deletions": 60,
+      "filesChanged": 8,
+      "files": [
+        {
+          "filename": "docs/src/content/docs/en/cli_reference.md",
+          "additions": 2,
+          "deletions": 2,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/en/cookbook/diffusion_models/minimax/minimax_h3.md",
+          "additions": 62,
+          "deletions": 6,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/zh/cookbook/diffusion_models/minimax/minimax_h3.md",
+          "additions": 2,
+          "deletions": 1,
+          "module": "docs/src"
+        },
+        {
+          "filename": "xllm-kernel/python/xllm_kernel/ops/attention/rainfusion/_compile.py",
+          "additions": 5,
+          "deletions": 4,
+          "module": "xllm-kernel/python"
+        },
+        {
+          "filename": "xllm-kernel/python/xllm_kernel/ops/attention/rainfusion/backend.py",
+          "additions": 46,
+          "deletions": 12,
+          "module": "xllm-kernel/python"
+        },
+        {
+          "filename": "xllm-kernel/python/xllm_kernel/ops/attention/rainfusion/tilelang.py",
+          "additions": 27,
+          "deletions": 21,
+          "module": "xllm-kernel/python"
+        },
+        {
+          "filename": "xllm/core/framework/config/dit_config.cpp",
+          "additions": 3,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/models/dit/minimax_h3_ref2va_topology.h",
+          "additions": 19,
+          "deletions": 13,
+          "module": "xllm/models"
+        }
+      ],
+      "tags": [
+        "feature",
+        "graph-runtime",
+        "medium-risk",
+        "affects-ascend"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/f08c264d72d2ee6934a559fdc2a1078f90a04ac0"
+    },
+    {
+      "sha": "bb90ccb21e23ef305a3e29766e614e17557431ec",
+      "parents": [
+        "7c9fe71a379162d0d3f69198f860a8d470d61cbf"
+      ],
+      "pr": "2856",
+      "date": "2026-12-14T14:36:54+08:00",
+      "dateKey": "2026-12-14",
+      "author": {
+        "name": "9wutong",
+        "email": "112637507+9wutong@users.noreply.github.com"
+      },
+      "title": "perf: fill the next python decode graph slot before its replay [1/2]. (#2856)",
+      "type": "performance",
+      "module": "Graph / Runtime",
+      "additions": 410,
+      "deletions": 85,
+      "filesChanged": 22,
+      "files": [
+        {
+          "filename": "tests/core/runtime/py_executor_kv_load_test.cpp",
+          "additions": 1,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/python/test_npu_paged_attention_numerics.py",
+          "additions": 71,
+          "deletions": 0,
+          "module": "tests/python"
+        },
+        {
+          "filename": "xllm/core/runtime/acl_graph_executor_impl.cpp",
+          "additions": 1,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/acl_graph_executor_impl.h",
+          "additions": 1,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/executor.cpp",
+          "additions": 1,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/executor.h",
+          "additions": 1,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/executor_impl.h",
+          "additions": 1,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/options.h",
+          "additions": 8,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/py_attention_metadata.cpp",
+          "additions": 6,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/py_attention_metadata.h",
+          "additions": 2,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/py_executor_impl.cpp",
+          "additions": 89,
+          "deletions": 36,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/py_executor_impl.h",
+          "additions": 16,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/vlm_executor_impl.cpp",
+          "additions": 1,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/vlm_executor_impl.h",
+          "additions": 1,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/worker_impl.cpp",
+          "additions": 1,
+          "deletions": 3,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/python/attention/backend.py",
+          "additions": 10,
+          "deletions": 0,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/attention/dense_dcp_backend.py",
+          "additions": 5,
+          "deletions": 0,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/attention/npu_paged_attention.py",
+          "additions": 11,
+          "deletions": 0,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/model_executor/executor.py",
+          "additions": 19,
+          "deletions": 0,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/model_executor/runners/acl_graph.py",
+          "additions": 18,
+          "deletions": 0,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/model_executor/runners/decode_acl_graph.py",
+          "additions": 144,
+          "deletions": 17,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/model_executor/runners/vision_acl_graph.py",
+          "additions": 2,
+          "deletions": 22,
+          "module": "xllm/python"
+        }
+      ],
+      "tags": [
+        "performance",
+        "graph-runtime",
+        "high-risk",
+        "affects-ascend"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/bb90ccb21e23ef305a3e29766e614e17557431ec"
+    },
+    {
+      "sha": "7c9fe71a379162d0d3f69198f860a8d470d61cbf",
+      "parents": [
+        "138476051c7dc7b7ad016e623cd2dcf26ec4afe2"
+      ],
+      "pr": "3089",
+      "date": "2026-12-14T13:21:15+08:00",
+      "dateKey": "2026-12-14",
+      "author": {
+        "name": "AII",
+        "email": "aii1275438796@gmail.com"
+      },
+      "title": "feat: enable Python MiniMax-H3 Ref2VA on Ascend 910B2. (#3089)",
+      "type": "feature",
+      "module": "NPU Backend",
+      "additions": 106,
+      "deletions": 21,
+      "filesChanged": 7,
+      "files": [
+        {
+          "filename": "docs/src/content/docs/en/cookbook/diffusion_models/minimax/minimax_h3.md",
+          "additions": 4,
+          "deletions": 0,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/zh/cookbook/diffusion_models/minimax/minimax_h3.md",
+          "additions": 4,
+          "deletions": 0,
+          "module": "docs/src"
+        },
+        {
+          "filename": "xllm/core/platform/platform.cpp",
+          "additions": 10,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/platform/platform.h",
+          "additions": 1,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/models/CMakeLists.txt",
+          "additions": 1,
+          "deletions": 0,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/dit/minimax_h3_ref2va_topology.h",
+          "additions": 61,
+          "deletions": 0,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/model_registry.cpp",
+          "additions": 25,
+          "deletions": 21,
+          "module": "xllm/models"
+        }
+      ],
+      "tags": [
+        "feature",
+        "npu-backend",
+        "affects-ascend"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/7c9fe71a379162d0d3f69198f860a8d470d61cbf"
+    },
+    {
+      "sha": "138476051c7dc7b7ad016e623cd2dcf26ec4afe2",
+      "parents": [
+        "94ec58f9e6033d64bf63bd126480c98205161547"
+      ],
+      "pr": "3088",
+      "date": "2026-12-14T13:19:49+08:00",
+      "dateKey": "2026-12-14",
+      "author": {
+        "name": "AII",
+        "email": "aii1275438796@gmail.com"
+      },
+      "title": "feat: support Python FL2VA keyframes for MiniMax-H3. (#3088)",
+      "type": "feature",
+      "module": "Model Support",
+      "additions": 246,
+      "deletions": 120,
+      "filesChanged": 10,
+      "files": [
+        {
+          "filename": "docs/src/content/docs/en/cookbook/diffusion_models/minimax/minimax_h3.md",
+          "additions": 9,
+          "deletions": 0,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/zh/cookbook/diffusion_models/minimax/minimax_h3.md",
+          "additions": 7,
+          "deletions": 0,
+          "module": "docs/src"
+        },
+        {
+          "filename": "tests/python/test_minimax_h3_w8a8.py",
+          "additions": 1,
+          "deletions": 0,
+          "module": "tests/python"
+        },
+        {
+          "filename": "xllm/models/dit/dit_model_policy.cpp",
+          "additions": 24,
+          "deletions": 20,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/dit/processors/minimax_h3_visual_processor.h",
+          "additions": 22,
+          "deletions": 10,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/dit/py_dit_model.cpp",
+          "additions": 64,
+          "deletions": 45,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/python/dit/models/transformers/minimax_h3.py",
+          "additions": 7,
+          "deletions": 8,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/dit/models/vaes/minimax_h3_vae.py",
+          "additions": 3,
+          "deletions": 1,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/dit/parallel.py",
+          "additions": 6,
+          "deletions": 1,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/dit/pipelines/minimax_h3.py",
+          "additions": 103,
+          "deletions": 35,
+          "module": "xllm/python"
+        }
+      ],
+      "tags": [
+        "feature",
+        "model-support",
+        "medium-risk"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/138476051c7dc7b7ad016e623cd2dcf26ec4afe2"
+    },
+    {
+      "sha": "94ec58f9e6033d64bf63bd126480c98205161547",
+      "parents": [
+        "e78f0ab42071db7d3c05bbd5b6deb4c7f202cb44"
+      ],
+      "pr": "3104",
+      "date": "2026-12-14T13:16:52+08:00",
+      "dateKey": "2026-12-14",
+      "author": {
+        "name": "Xu Zhang",
+        "email": "45782417+XuZhang99@users.noreply.github.com"
+      },
+      "title": "build: link the shared chat template implementation into xllm-service. (#3104)",
+      "type": "chore",
+      "module": "Engineering",
+      "additions": 2,
+      "deletions": 1,
+      "filesChanged": 1,
+      "files": [
+        {
+          "filename": "xllm-service/xllm_service/chat_template/CMakeLists.txt",
+          "additions": 2,
+          "deletions": 1,
+          "module": "xllm-service/xllm_service"
+        }
+      ],
+      "tags": [
+        "chore",
+        "engineering"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/94ec58f9e6033d64bf63bd126480c98205161547"
+    },
+    {
+      "sha": "e78f0ab42071db7d3c05bbd5b6deb4c7f202cb44",
+      "parents": [
+        "35b11d98240d21decc7848ef11eb808dbbfd65d8"
+      ],
+      "pr": "3046",
+      "date": "2026-12-14T12:39:58+08:00",
+      "dateKey": "2026-12-14",
+      "author": {
+        "name": "AII",
+        "email": "aii1275438796@gmail.com"
+      },
+      "title": "perf: extend MiniMax-H3 token sharding on Ascend. (#3046)",
+      "type": "performance",
+      "module": "NPU Backend",
+      "additions": 35,
+      "deletions": 9,
+      "filesChanged": 1,
+      "files": [
+        {
+          "filename": "xllm/python/dit/models/transformers/minimax_h3.py",
+          "additions": 35,
+          "deletions": 9,
+          "module": "xllm/python"
+        }
+      ],
+      "tags": [
+        "performance",
+        "npu-backend",
+        "affects-ascend"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/e78f0ab42071db7d3c05bbd5b6deb4c7f202cb44"
+    },
+    {
+      "sha": "35b11d98240d21decc7848ef11eb808dbbfd65d8",
+      "parents": [
+        "aa04000f7096e122113753c0e58ae1d501ec166b"
+      ],
+      "pr": "3043",
+      "date": "2026-12-14T12:37:59+08:00",
+      "dateKey": "2026-12-14",
+      "author": {
+        "name": "AII",
+        "email": "aii1275438796@gmail.com"
+      },
+      "title": "feat: support online and offline w8a8 minimax-h3 inference. (#3043)",
+      "type": "feature",
+      "module": "Model Support",
+      "additions": 898,
+      "deletions": 32,
+      "filesChanged": 15,
+      "files": [
+        {
+          "filename": "docs/src/content/docs/en/cli_reference.md",
+          "additions": 1,
+          "deletions": 0,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/en/cookbook/diffusion_models/minimax/minimax_h3.md",
+          "additions": 25,
+          "deletions": 0,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/zh/cli_reference.md",
+          "additions": 1,
+          "deletions": 0,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/zh/cookbook/diffusion_models/minimax/minimax_h3.md",
+          "additions": 22,
+          "deletions": 0,
+          "module": "docs/src"
+        },
+        {
+          "filename": "tests/python/test_minimax_h3_w8a8.py",
+          "additions": 418,
+          "deletions": 0,
+          "module": "tests/python"
+        },
+        {
+          "filename": "tools/quantize_minimax_h3.py",
+          "additions": 159,
+          "deletions": 0,
+          "module": "tools/quantize_minimax_h3.py"
+        },
+        {
+          "filename": "xllm/core/framework/config/dit_config.cpp",
+          "additions": 17,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/config/dit_config.h",
+          "additions": 4,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/models/dit/py_dit_model.cpp",
+          "additions": 13,
+          "deletions": 0,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/model_registry.cpp",
+          "additions": 5,
+          "deletions": 5,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/python/dit/models/transformers/minimax_h3.py",
+          "additions": 39,
+          "deletions": 13,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/dit/models/transformers/minimax_h3_weights.py",
+          "additions": 68,
+          "deletions": 0,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/dit/parallel.py",
+          "additions": 111,
+          "deletions": 10,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/dit/pipelines/minimax_h3.py",
+          "additions": 13,
+          "deletions": 3,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/kernels_npu/linear.py",
+          "additions": 2,
+          "deletions": 1,
+          "module": "xllm/python"
+        }
+      ],
+      "tags": [
+        "feature",
+        "model-support",
+        "medium-risk"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/35b11d98240d21decc7848ef11eb808dbbfd65d8"
+    },
+    {
+      "sha": "aa04000f7096e122113753c0e58ae1d501ec166b",
+      "parents": [
+        "f2b0c092d1677b1117107b3236fb845de23a0e34"
+      ],
+      "pr": "3083",
+      "date": "2026-12-13T22:11:24+08:00",
+      "dateKey": "2026-12-13",
+      "author": {
+        "name": "Xu Zhang",
+        "email": "45782417+XuZhang99@users.noreply.github.com"
+      },
+      "title": "build: remove the smhasher dependency from xllm and xllm-service. (#3083)",
+      "type": "chore",
+      "module": "Inference Engine",
+      "additions": 7,
+      "deletions": 162,
+      "filesChanged": 16,
+      "files": [
+        {
+          "filename": ".gitmodules",
+          "additions": 0,
+          "deletions": 4,
+          "module": ".gitmodules"
+        },
+        {
+          "filename": "THIRDPARTYNOTICES.md",
+          "additions": 0,
+          "deletions": 29,
+          "module": "THIRDPARTYNOTICES.md"
+        },
+        {
+          "filename": "docs/src/content/docs/en/features/prefix_cache.md",
+          "additions": 1,
+          "deletions": 1,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/en/xllm_service/getting_started.md",
+          "additions": 1,
+          "deletions": 1,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/zh/features/prefix_cache.md",
+          "additions": 1,
+          "deletions": 1,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/zh/xllm_service/getting_started.md",
+          "additions": 1,
+          "deletions": 1,
+          "module": "docs/src"
+        },
+        {
+          "filename": "third_party/CMakeLists.txt",
+          "additions": 0,
+          "deletions": 11,
+          "module": "third_party/CMakeLists.txt"
+        },
+        {
+          "filename": "third_party/smhasher",
+          "additions": 0,
+          "deletions": 1,
+          "module": "third_party/smhasher"
+        },
+        {
+          "filename": "xllm-service/README.md",
+          "additions": 1,
+          "deletions": 1,
+          "module": "xllm-service/README.md"
+        },
+        {
+          "filename": "xllm-service/README_zh.md",
+          "additions": 1,
+          "deletions": 1,
+          "module": "xllm-service/README_zh.md"
+        },
+        {
+          "filename": "xllm-service/THIRDPARTYNOTICES.md",
+          "additions": 0,
+          "deletions": 29,
+          "module": "xllm-service/THIRDPARTYNOTICES.md"
+        },
+        {
+          "filename": "xllm-service/third_party/CMakeLists.txt",
+          "additions": 0,
+          "deletions": 1,
+          "module": "xllm-service/third_party"
+        },
+        {
+          "filename": "xllm-service/xllm_service/common/CMakeLists.txt",
+          "additions": 0,
+          "deletions": 1,
+          "module": "xllm-service/xllm_service"
+        },
+        {
+          "filename": "xllm/core/kv_cache/block/CMakeLists.txt",
+          "additions": 0,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/prefix/CMakeLists.txt",
+          "additions": 0,
+          "deletions": 2,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/prefix/prefix_cache_benchmark.cpp",
+          "additions": 1,
+          "deletions": 77,
+          "module": "xllm/core"
+        }
+      ],
+      "tags": [
+        "chore",
+        "inference-engine",
+        "medium-risk"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/aa04000f7096e122113753c0e58ae1d501ec166b"
+    },
+    {
+      "sha": "f2b0c092d1677b1117107b3236fb845de23a0e34",
+      "parents": [
+        "b4098afc0faa013c2c0c6ce5c7256c22c0b81b48"
+      ],
+      "pr": "3082",
+      "date": "2026-12-13T22:10:15+08:00",
+      "dateKey": "2026-12-13",
+      "author": {
+        "name": "Xu Zhang",
+        "email": "45782417+XuZhang99@users.noreply.github.com"
+      },
+      "title": "perf: skip redundant utf-8 validation for minijinja prompts. (#3082)",
+      "type": "performance",
+      "module": "tests/core",
+      "additions": 286,
+      "deletions": 52,
+      "filesChanged": 22,
+      "files": [
+        {
+          "filename": "tests/core/framework/chat_template/chat_template_test.cpp",
+          "additions": 20,
+          "deletions": 2,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/framework/tokenizer/CMakeLists.txt",
+          "additions": 1,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/framework/tokenizer/fast_tokenizer_test.cpp",
+          "additions": 38,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "xllm/api_service/anthropic_service_impl.cpp",
+          "additions": 4,
+          "deletions": 3,
+          "module": "xllm/api_service"
+        },
+        {
+          "filename": "xllm/core/common/CMakeLists.txt",
+          "additions": 1,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/common/prompt_text.h",
+          "additions": 43,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/distributed_runtime/llm_master.cpp",
+          "additions": 2,
+          "deletions": 2,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/chat_template/chat_template.cpp",
+          "additions": 10,
+          "deletions": 3,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/chat_template/chat_template.h",
+          "additions": 7,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/chat_template/chat_template_benchmark.cpp",
+          "additions": 9,
+          "deletions": 7,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/chat_template/rust_chat_template.cpp",
+          "additions": 18,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/chat_template/rust_chat_template.h",
+          "additions": 5,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/request/llm_request_factory.cpp",
+          "additions": 31,
+          "deletions": 14,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/request/llm_request_factory.h",
+          "additions": 11,
+          "deletions": 3,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/request/vlm_request_factory.cpp",
+          "additions": 1,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/tokenizer/fast_tokenizer.cpp",
+          "additions": 19,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/tokenizer/fast_tokenizer.h",
+          "additions": 9,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/tokenizer/tokenizer.h",
+          "additions": 7,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/tokenizer/tokenizer_proxy.cpp",
+          "additions": 6,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/tokenizer/tokenizer_proxy.h",
+          "additions": 4,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/tokenizer/tokenizers/src/lib.rs",
+          "additions": 33,
+          "deletions": 14,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/tokenizer/tokenizers/tokenizers.h",
+          "additions": 7,
+          "deletions": 0,
+          "module": "xllm/core"
+        }
+      ],
+      "tags": [
+        "performance",
+        "tests-core",
+        "high-risk"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/f2b0c092d1677b1117107b3236fb845de23a0e34"
+    },
+    {
+      "sha": "b4098afc0faa013c2c0c6ce5c7256c22c0b81b48",
+      "parents": [
+        "ae632953a93051d27594f0be3183a2f8e2b06aab"
+      ],
+      "pr": "3080",
+      "date": "2026-12-13T20:05:30+08:00",
+      "dateKey": "2026-12-13",
+      "author": {
+        "name": "Xu Zhang",
+        "email": "45782417+XuZhang99@users.noreply.github.com"
+      },
+      "title": "perf: write minijinja output directly into prompt buffers. (#3080)",
+      "type": "performance",
+      "module": "tests/core",
+      "additions": 84,
+      "deletions": 26,
+      "filesChanged": 6,
+      "files": [
+        {
+          "filename": "tests/core/framework/chat_template/chat_template_test.cpp",
+          "additions": 2,
+          "deletions": 1,
+          "module": "tests/core"
+        },
+        {
+          "filename": "xllm/core/framework/chat_template/minijinja_renderer.cpp",
+          "additions": 27,
+          "deletions": 7,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/chat_template/rust/Cargo.toml",
+          "additions": 5,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/chat_template/rust/renderer.h",
+          "additions": 13,
+          "deletions": 6,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/chat_template/rust/src/input.rs",
+          "additions": 1,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/chat_template/rust/src/lib.rs",
+          "additions": 36,
+          "deletions": 11,
+          "module": "xllm/core"
+        }
+      ],
+      "tags": [
+        "performance",
+        "tests-core"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/b4098afc0faa013c2c0c6ce5c7256c22c0b81b48"
+    },
+    {
+      "sha": "ae632953a93051d27594f0be3183a2f8e2b06aab",
+      "parents": [
+        "b405c5f39bf8db6bc793ad876b61148694e53e91"
+      ],
+      "pr": "3079",
+      "date": "2026-12-13T19:07:28+08:00",
+      "dateKey": "2026-12-13",
+      "author": {
+        "name": "Xu Zhang",
+        "email": "45782417+XuZhang99@users.noreply.github.com"
+      },
+      "title": "perf: copy fast tokenizer ids in bulk. (#3079)",
+      "type": "performance",
+      "module": "tests/core",
+      "additions": 4,
+      "deletions": 4,
+      "filesChanged": 2,
+      "files": [
+        {
+          "filename": "tests/core/framework/tokenizer/fast_tokenizer_test.cpp",
+          "additions": 2,
+          "deletions": 2,
+          "module": "tests/core"
+        },
+        {
+          "filename": "xllm/core/framework/tokenizer/fast_tokenizer.cpp",
+          "additions": 2,
+          "deletions": 2,
+          "module": "xllm/core"
+        }
+      ],
+      "tags": [
+        "performance",
+        "tests-core"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/ae632953a93051d27594f0be3183a2f8e2b06aab"
+    },
+    {
+      "sha": "b405c5f39bf8db6bc793ad876b61148694e53e91",
+      "parents": [
+        "b9f2d0aaad54fe5bf4c9ac3fbdb4538c4458091c"
+      ],
+      "pr": "3078",
+      "date": "2026-12-13T19:04:15+08:00",
+      "dateKey": "2026-12-13",
+      "author": {
+        "name": "Tongxuan Liu",
+        "email": "tongxuan.ltx@mail.ustc.edu.cn"
+      },
+      "title": "refactor: capture model implementation in master options. (#3078)",
+      "type": "refactor",
+      "module": "Model Support",
+      "additions": 73,
+      "deletions": 115,
+      "filesChanged": 15,
+      "files": [
+        {
+          "filename": "tests/core/common/options_test.cpp",
+          "additions": 14,
+          "deletions": 38,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/distributed_runtime/runtime_options_creator_test.cpp",
+          "additions": 16,
+          "deletions": 6,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/framework/config/shared_kv_cache_config_test.cpp",
+          "additions": 4,
+          "deletions": 2,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/framework/parallel_state/npu_cp_capability_test.cpp",
+          "additions": 15,
+          "deletions": 45,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/models/model_registry_test.cpp",
+          "additions": 5,
+          "deletions": 0,
+          "module": "tests/models"
+        },
+        {
+          "filename": "xllm/core/common/options.cpp",
+          "additions": 3,
+          "deletions": 4,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/common/options.h",
+          "additions": 3,
+          "deletions": 5,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/distributed_runtime/dit_master.cpp",
+          "additions": 2,
+          "deletions": 4,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/distributed_runtime/master.cpp",
+          "additions": 2,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/distributed_runtime/runtime_options_creator.h",
+          "additions": 1,
+          "deletions": 2,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/distributed_runtime/vlm_master.cpp",
+          "additions": 1,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/config/kv_cache_store_config_validation.cpp",
+          "additions": 1,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/config/parallel_config_validation.cpp",
+          "additions": 3,
+          "deletions": 4,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/models/model_registry.cpp",
+          "additions": 1,
+          "deletions": 2,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/pybind/bind.cpp",
+          "additions": 2,
+          "deletions": 2,
+          "module": "xllm/pybind"
+        }
+      ],
+      "tags": [
+        "refactor",
+        "model-support",
+        "medium-risk"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/b405c5f39bf8db6bc793ad876b61148694e53e91"
+    },
+    {
+      "sha": "b9f2d0aaad54fe5bf4c9ac3fbdb4538c4458091c",
+      "parents": [
+        "9690b44c30fb14f1a222e1718a5e276e6de40805"
+      ],
+      "pr": "3077",
+      "date": "2026-12-13T19:01:02+08:00",
+      "dateKey": "2026-12-13",
+      "author": {
+        "name": "Xu Zhang",
+        "email": "45782417+XuZhang99@users.noreply.github.com"
+      },
+      "title": "perf: accelerate tokenizer utf-8 validation with simd. (#3077)",
+      "type": "performance",
+      "module": "tests/core",
+      "additions": 33,
+      "deletions": 3,
+      "filesChanged": 3,
+      "files": [
+        {
+          "filename": "tests/core/framework/tokenizer/fast_tokenizer_test.cpp",
+          "additions": 29,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "xllm/core/framework/tokenizer/tokenizers/Cargo.toml",
+          "additions": 1,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/tokenizer/tokenizers/src/lib.rs",
+          "additions": 3,
+          "deletions": 3,
+          "module": "xllm/core"
+        }
+      ],
+      "tags": [
+        "performance",
+        "tests-core"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/b9f2d0aaad54fe5bf4c9ac3fbdb4538c4458091c"
+    },
+    {
+      "sha": "9690b44c30fb14f1a222e1718a5e276e6de40805",
+      "parents": [
+        "a553af76c53c55a0aafceb9c25a6e8a61cc725a1"
+      ],
+      "pr": "3076",
+      "date": "2026-12-13T18:23:47+08:00",
+      "dateKey": "2026-12-13",
+      "author": {
+        "name": "Xu Zhang",
+        "email": "45782417+XuZhang99@users.noreply.github.com"
+      },
+      "title": "build: move NPU Triton binaries into xllm_kernel. (#3076)",
+      "type": "chore",
+      "module": "Graph / Runtime",
+      "additions": 59,
+      "deletions": 252,
+      "filesChanged": 9,
+      "files": [
+        {
+          "filename": "cibuild/build_npu.sh",
+          "additions": 0,
+          "deletions": 5,
+          "module": "cibuild/build_npu.sh"
+        },
+        {
+          "filename": "docker/ascend/entrypoint.sh",
+          "additions": 0,
+          "deletions": 5,
+          "module": "docker/ascend"
+        },
+        {
+          "filename": "scripts/build_support/npu_triton.py",
+          "additions": 3,
+          "deletions": 1,
+          "module": "scripts/build_support"
+        },
+        {
+          "filename": "setup.py",
+          "additions": 3,
+          "deletions": 57,
+          "module": "setup.py"
+        },
+        {
+          "filename": "tests/scripts/test_build_commands.py",
+          "additions": 1,
+          "deletions": 6,
+          "module": "tests/scripts"
+        },
+        {
+          "filename": "xllm-kernel/csrc/npu/triton_adapter/CMakeLists.txt",
+          "additions": 29,
+          "deletions": 26,
+          "module": "xllm-kernel/csrc"
+        },
+        {
+          "filename": "xllm-kernel/csrc/npu/triton_adapter/kernel_registry.cpp",
+          "additions": 17,
+          "deletions": 10,
+          "module": "xllm-kernel/csrc"
+        },
+        {
+          "filename": "xllm-kernel/csrc/npu/triton_adapter/kernel_registry.h",
+          "additions": 1,
+          "deletions": 2,
+          "module": "xllm-kernel/csrc"
+        },
+        {
+          "filename": "xllm-kernel/csrc/npu/triton_adapter/operation_base.h",
+          "additions": 5,
+          "deletions": 140,
+          "module": "xllm-kernel/csrc"
+        }
+      ],
+      "tags": [
+        "chore",
+        "graph-runtime",
+        "medium-risk",
+        "affects-ascend"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/9690b44c30fb14f1a222e1718a5e276e6de40805"
+    },
+    {
+      "sha": "a553af76c53c55a0aafceb9c25a6e8a61cc725a1",
+      "parents": [
+        "fb3a013cba4d01f2128900b21464f8bc683b58e7"
+      ],
+      "pr": "3070",
+      "date": "2026-12-13T18:20:17+08:00",
+      "dateKey": "2026-12-13",
+      "author": {
+        "name": "Xu Zhang",
+        "email": "45782417+XuZhang99@users.noreply.github.com"
+      },
+      "title": "feat: select Fastokens automatically for compatible tokenizers. (#3070)",
+      "type": "feature",
+      "module": "Engineering",
+      "additions": 667,
+      "deletions": 496,
+      "filesChanged": 21,
+      "files": [
+        {
+          "filename": "cmake/cargo_library.cmake",
+          "additions": 17,
+          "deletions": 12,
+          "module": "cmake/cargo_library.cmake"
+        },
+        {
+          "filename": "tests/core/framework/tokenizer/fast_tokenizer_test.cpp",
+          "additions": 137,
+          "deletions": 3,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/processors/multimodal_processor_test.cpp",
+          "additions": 89,
+          "deletions": 1,
+          "module": "tests/processors"
+        },
+        {
+          "filename": "xllm-service/tests/xllm_service/tokenizer/tokenizer_test.cpp",
+          "additions": 52,
+          "deletions": 0,
+          "module": "xllm-service/tests"
+        },
+        {
+          "filename": "xllm-service/xllm_service/tokenizer/CMakeLists.txt",
+          "additions": 5,
+          "deletions": 1,
+          "module": "xllm-service/xllm_service"
+        },
+        {
+          "filename": "xllm-service/xllm_service/tokenizer/fast_tokenizer.cpp",
+          "additions": 31,
+          "deletions": 20,
+          "module": "xllm-service/xllm_service"
+        },
+        {
+          "filename": "xllm-service/xllm_service/tokenizer/fast_tokenizer.h",
+          "additions": 12,
+          "deletions": 3,
+          "module": "xllm-service/xllm_service"
+        },
+        {
+          "filename": "xllm-service/xllm_service/tokenizer/tokenizer_factory.cpp",
+          "additions": 4,
+          "deletions": 2,
+          "module": "xllm-service/xllm_service"
+        },
+        {
+          "filename": "xllm-service/xllm_service/tokenizer/tokenizers/CMakeLists.txt",
+          "additions": 0,
+          "deletions": 9,
+          "module": "xllm-service/xllm_service"
+        },
+        {
+          "filename": "xllm-service/xllm_service/tokenizer/tokenizers/Cargo.toml",
+          "additions": 0,
+          "deletions": 11,
+          "module": "xllm-service/xllm_service"
+        },
+        {
+          "filename": "xllm-service/xllm_service/tokenizer/tokenizers/src/lib.rs",
+          "additions": 0,
+          "deletions": 204,
+          "module": "xllm-service/xllm_service"
+        },
+        {
+          "filename": "xllm-service/xllm_service/tokenizer/tokenizers/tokenizers.h",
+          "additions": 0,
+          "deletions": 71,
+          "module": "xllm-service/xllm_service"
+        },
+        {
+          "filename": "xllm/core/framework/tokenizer/CMakeLists.txt",
+          "additions": 1,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/tokenizer/fast_tokenizer.cpp",
+          "additions": 42,
+          "deletions": 19,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/tokenizer/fast_tokenizer.h",
+          "additions": 9,
+          "deletions": 4,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/tokenizer/fast_tokenizer_impl.h",
+          "additions": 29,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/tokenizer/tokenizer_factory.cpp",
+          "additions": 4,
+          "deletions": 2,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/tokenizer/tokenizers/CMakeLists.txt",
+          "additions": 13,
+          "deletions": 4,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/tokenizer/tokenizers/Cargo.toml",
+          "additions": 2,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/tokenizer/tokenizers/src/lib.rs",
+          "additions": 188,
+          "deletions": 110,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/tokenizer/tokenizers/tokenizers.h",
+          "additions": 32,
+          "deletions": 20,
+          "module": "xllm/core"
+        }
+      ],
+      "tags": [
+        "feature",
+        "engineering",
+        "high-risk"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/a553af76c53c55a0aafceb9c25a6e8a61cc725a1"
+    },
+    {
+      "sha": "fb3a013cba4d01f2128900b21464f8bc683b58e7",
+      "parents": [
+        "a5bf1f3b661183d6832f56cd06bd226f95412f7a"
+      ],
+      "pr": "3071",
+      "date": "2026-12-13T18:18:54+08:00",
+      "dateKey": "2026-12-13",
+      "author": {
+        "name": "Xu Zhang",
+        "email": "45782417+XuZhang99@users.noreply.github.com"
+      },
+      "title": "feat: add opt-in rust minijinja chat rendering. (#3071)",
+      "type": "feature",
+      "module": "Model Support",
+      "additions": 1528,
+      "deletions": 148,
+      "filesChanged": 40,
+      "files": [
+        {
+          "filename": "docs/src/content/docs/en/cli_reference.md",
+          "additions": 1,
+          "deletions": 0,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/zh/cli_reference.md",
+          "additions": 1,
+          "deletions": 0,
+          "module": "docs/src"
+        },
+        {
+          "filename": "tests/core/framework/chat_template/CMakeLists.txt",
+          "additions": 1,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/framework/chat_template/chat_template_test.cpp",
+          "additions": 179,
+          "deletions": 8,
+          "module": "tests/core"
+        },
+        {
+          "filename": "xllm-service/tests/xllm_service/chat_template/jinja_chat_template_test.cpp",
+          "additions": 68,
+          "deletions": 0,
+          "module": "xllm-service/tests"
+        },
+        {
+          "filename": "xllm-service/xllm_service/chat_template/CMakeLists.txt",
+          "additions": 19,
+          "deletions": 0,
+          "module": "xllm-service/xllm_service"
+        },
+        {
+          "filename": "xllm-service/xllm_service/chat_template/jinja_chat_template.cpp",
+          "additions": 48,
+          "deletions": 13,
+          "module": "xllm-service/xllm_service"
+        },
+        {
+          "filename": "xllm-service/xllm_service/chat_template/jinja_chat_template.h",
+          "additions": 5,
+          "deletions": 2,
+          "module": "xllm-service/xllm_service"
+        },
+        {
+          "filename": "xllm-service/xllm_service/common/global_gflags.cpp",
+          "additions": 3,
+          "deletions": 0,
+          "module": "xllm-service/xllm_service"
+        },
+        {
+          "filename": "xllm-service/xllm_service/common/global_gflags.h",
+          "additions": 1,
+          "deletions": 0,
+          "module": "xllm-service/xllm_service"
+        },
+        {
+          "filename": "xllm-service/xllm_service/common/options.h",
+          "additions": 1,
+          "deletions": 0,
+          "module": "xllm-service/xllm_service"
+        },
+        {
+          "filename": "xllm-service/xllm_service/common/types.h",
+          "additions": 2,
+          "deletions": 2,
+          "module": "xllm-service/xllm_service"
+        },
+        {
+          "filename": "xllm-service/xllm_service/master.cpp",
+          "additions": 1,
+          "deletions": 0,
+          "module": "xllm-service/xllm_service"
+        },
+        {
+          "filename": "xllm-service/xllm_service/scheduler/scheduler.cpp",
+          "additions": 2,
+          "deletions": 1,
+          "module": "xllm-service/xllm_service"
+        },
+        {
+          "filename": "xllm/core/common/global_flags.h",
+          "additions": 1,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/chat_template/CMakeLists.txt",
+          "additions": 32,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/chat_template/chat_template_benchmark.cpp",
+          "additions": 15,
+          "deletions": 4,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/chat_template/chat_template_factory.cpp",
+          "additions": 8,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/chat_template/jinja_chat_template.cpp",
+          "additions": 6,
+          "deletions": 109,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/chat_template/jinja_chat_template.h",
+          "additions": 0,
+          "deletions": 2,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/chat_template/minijinja_renderer.cpp",
+          "additions": 158,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/chat_template/minijinja_renderer.h",
+          "additions": 173,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/chat_template/rust/CMakeLists.txt",
+          "additions": 9,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/chat_template/rust/Cargo.toml",
+          "additions": 16,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/chat_template/rust/renderer.h",
+          "additions": 76,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/chat_template/rust/src/generation.rs",
+          "additions": 108,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/chat_template/rust/src/input.rs",
+          "additions": 116,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/chat_template/rust/src/lib.rs",
+          "additions": 173,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/chat_template/rust_chat_template.cpp",
+          "additions": 51,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/chat_template/rust_chat_template.h",
+          "additions": 40,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/chat_template/template_inputs.cpp",
+          "additions": 135,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/chat_template/template_inputs.h",
+          "additions": 45,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/config/model_config.cpp",
+          "additions": 9,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/config/model_config.h",
+          "additions": 3,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/pybind/args.py",
+          "additions": 8,
+          "deletions": 0,
+          "module": "xllm/pybind"
+        },
+        {
+          "filename": "xllm/pybind/bind.cpp",
+          "additions": 6,
+          "deletions": 2,
+          "module": "xllm/pybind"
+        },
+        {
+          "filename": "xllm/pybind/embedding.py",
+          "additions": 2,
+          "deletions": 1,
+          "module": "xllm/pybind"
+        },
+        {
+          "filename": "xllm/pybind/llm.py",
+          "additions": 2,
+          "deletions": 1,
+          "module": "xllm/pybind"
+        },
+        {
+          "filename": "xllm/pybind/utils.py",
+          "additions": 2,
+          "deletions": 1,
+          "module": "xllm/pybind"
+        },
+        {
+          "filename": "xllm/pybind/vlm.py",
+          "additions": 2,
+          "deletions": 1,
+          "module": "xllm/pybind"
+        }
+      ],
+      "tags": [
+        "feature",
+        "model-support",
+        "high-risk"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/fb3a013cba4d01f2128900b21464f8bc683b58e7"
+    },
     {
       "sha": "a5bf1f3b661183d6832f56cd06bd226f95412f7a",
       "parents": [
