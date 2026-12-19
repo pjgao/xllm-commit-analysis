@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T21:24:03.636Z",
+  "generatedAt": "2026-12-19T20:40:28.000Z",
   "repo": {
     "id": "xllm",
     "name": "xllm",
@@ -8,13 +8,13 @@
     "ref": "main"
   },
   "summary": {
-    "commits": 2660,
+    "commits": 2662,
     "contributors": 137,
-    "additions": 1771926,
-    "deletions": 752863,
-    "filesChanged": 46102,
+    "additions": 1777149,
+    "deletions": 755139,
+    "filesChanged": 46207,
     "firstDate": "2025-08-23",
-    "latestDate": "2026-12-18",
+    "latestDate": "2026-12-19",
     "topAuthors": [
       {
         "name": "Tongxuan Liu",
@@ -60,10 +60,10 @@
       },
       {
         "name": "wai-bao",
-        "commits": 85,
-        "additions": 54584,
-        "deletions": 110530,
-        "files": 3802
+        "commits": 86,
+        "additions": 55324,
+        "deletions": 112160,
+        "files": 3833
       },
       {
         "name": "Zhiwei Liang",
@@ -104,7 +104,7 @@
     "topModules": [
       {
         "key": "Graph / Runtime",
-        "count": 905
+        "count": 907
       },
       {
         "key": "Inference Engine",
@@ -154,7 +154,7 @@
     "typeBreakdown": [
       {
         "key": "feature",
-        "count": 724
+        "count": 725
       },
       {
         "key": "bugfix",
@@ -162,7 +162,7 @@
       },
       {
         "key": "refactor",
-        "count": 583
+        "count": 584
       },
       {
         "key": "performance",
@@ -572,7 +572,8 @@
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
   ],
   "dailySummaries": {
     "2026-06-24": {
@@ -1481,6 +1482,692 @@
     }
   },
   "commits": [
+    {
+      "sha": "c40d0e81a66d657c1230b4a1782790ff5c584e89",
+      "parents": [
+        "f8e4188c63eb8be2fff6d7ea0efb1710dbb15b37"
+      ],
+      "pr": "3191",
+      "date": "2026-12-19T22:51:30+08:00",
+      "dateKey": "2026-12-19",
+      "author": {
+        "name": "wai-bao",
+        "email": "325023965+wai-bao@users.noreply.github.com"
+      },
+      "title": "refactor: derive linear attention execution from state tensors. (#3191)",
+      "type": "refactor",
+      "module": "Graph / Runtime",
+      "additions": 740,
+      "deletions": 1630,
+      "filesChanged": 31,
+      "files": [
+        {
+          "filename": "tests/python/test_csa_attention.py",
+          "additions": 0,
+          "deletions": 3,
+          "module": "tests/python"
+        },
+        {
+          "filename": "tests/python/test_decode_acl_graph.py",
+          "additions": 16,
+          "deletions": 3,
+          "module": "tests/python"
+        },
+        {
+          "filename": "tests/python/test_decode_acl_graph_metadata.py",
+          "additions": 6,
+          "deletions": 5,
+          "module": "tests/python"
+        },
+        {
+          "filename": "tests/python/test_decode_cuda_graph.py",
+          "additions": 11,
+          "deletions": 0,
+          "module": "tests/python"
+        },
+        {
+          "filename": "tests/python/test_deepseek_v41_model.py",
+          "additions": 21,
+          "deletions": 41,
+          "module": "tests/python"
+        },
+        {
+          "filename": "tests/python/test_dsa_metadata.py",
+          "additions": 0,
+          "deletions": 1,
+          "module": "tests/python"
+        },
+        {
+          "filename": "tests/python/test_glm53_linear_state_io.py",
+          "additions": 105,
+          "deletions": 391,
+          "module": "tests/python"
+        },
+        {
+          "filename": "tests/python/test_linear_state_io_indices.py",
+          "additions": 0,
+          "deletions": 117,
+          "module": "tests/python"
+        },
+        {
+          "filename": "tests/python/test_model_executor.py",
+          "additions": 1,
+          "deletions": 2,
+          "module": "tests/python"
+        },
+        {
+          "filename": "tests/python/test_npu_paged_attention_cp.py",
+          "additions": 0,
+          "deletions": 1,
+          "module": "tests/python"
+        },
+        {
+          "filename": "tests/python/test_npu_paged_attention_numerics.py",
+          "additions": 3,
+          "deletions": 5,
+          "module": "tests/python"
+        },
+        {
+          "filename": "tests/python/test_qwen38_block_draft.py",
+          "additions": 6,
+          "deletions": 6,
+          "module": "tests/python"
+        },
+        {
+          "filename": "tests/python/test_qwen3_5_npu.py",
+          "additions": 67,
+          "deletions": 156,
+          "module": "tests/python"
+        },
+        {
+          "filename": "tests/python/test_shared_kv_cache_layout.py",
+          "additions": 8,
+          "deletions": 43,
+          "module": "tests/python"
+        },
+        {
+          "filename": "xllm/python/attention/backend.py",
+          "additions": 53,
+          "deletions": 152,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/attention/csa2_attention.py",
+          "additions": 73,
+          "deletions": 108,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/attention/csa_attention.py",
+          "additions": 9,
+          "deletions": 12,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/attention/dense_dcp_metadata_builder.py",
+          "additions": 20,
+          "deletions": 7,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/attention/dsa_metadata.py",
+          "additions": 0,
+          "deletions": 2,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/attention/flashinfer.py",
+          "additions": 7,
+          "deletions": 9,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/attention/flashinfer_fp8_kv.py",
+          "additions": 7,
+          "deletions": 2,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/attention/kda_linear_attention.py",
+          "additions": 85,
+          "deletions": 220,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/attention/npu_paged_attention.py",
+          "additions": 24,
+          "deletions": 20,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/layers/npu/qwen3_5/gated_delta_net.py",
+          "additions": 21,
+          "deletions": 39,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/layers/npu/qwen3_5/gdn_metadata.py",
+          "additions": 2,
+          "deletions": 5,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/layers/npu/qwen3_5/gdn_metadata_builder.py",
+          "additions": 122,
+          "deletions": 201,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/model_executor/runners/acl_graph.py",
+          "additions": 1,
+          "deletions": 3,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/model_executor/runners/decode_acl_graph.py",
+          "additions": 29,
+          "deletions": 35,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/model_executor/runners/decode_cuda_graph.py",
+          "additions": 15,
+          "deletions": 4,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/models/deepseek_v41.py",
+          "additions": 22,
+          "deletions": 32,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/models/glm5_next.py",
+          "additions": 6,
+          "deletions": 5,
+          "module": "xllm/python"
+        }
+      ],
+      "tags": [
+        "refactor",
+        "graph-runtime",
+        "high-risk",
+        "affects-ascend"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/c40d0e81a66d657c1230b4a1782790ff5c584e89"
+    },
+    {
+      "sha": "f8e4188c63eb8be2fff6d7ea0efb1710dbb15b37",
+      "parents": [
+        "3a495ed9b6949e9955119add01bb8379b4afd49c"
+      ],
+      "pr": "3175",
+      "date": "2026-12-19T17:18:27+08:00",
+      "dateKey": "2026-12-19",
+      "author": {
+        "name": "rhythm-agent-infra",
+        "email": "bryanfreeman507@gmail.com"
+      },
+      "title": "feat: connect global kv store to the official LMCache server. (#3175)",
+      "type": "feature",
+      "module": "Graph / Runtime",
+      "additions": 4483,
+      "deletions": 646,
+      "filesChanged": 74,
+      "files": [
+        {
+          "filename": "CMakeLists.txt",
+          "additions": 2,
+          "deletions": 0,
+          "module": "CMakeLists.txt"
+        },
+        {
+          "filename": "THIRDPARTYNOTICES.md",
+          "additions": 17,
+          "deletions": 0,
+          "module": "THIRDPARTYNOTICES.md"
+        },
+        {
+          "filename": "docs/src/content/docs/en/cli_reference.md",
+          "additions": 3,
+          "deletions": 9,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/en/features/global_kvcache.md",
+          "additions": 92,
+          "deletions": 50,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/zh/cli_reference.md",
+          "additions": 3,
+          "deletions": 9,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/zh/features/global_kvcache.md",
+          "additions": 95,
+          "deletions": 53,
+          "module": "docs/src"
+        },
+        {
+          "filename": "scripts/kvcache_store/README.md",
+          "additions": 6,
+          "deletions": 11,
+          "module": "scripts/kvcache_store"
+        },
+        {
+          "filename": "scripts/kvcache_store/xllm_mooncake_ha_args.sh",
+          "additions": 19,
+          "deletions": 6,
+          "module": "scripts/kvcache_store"
+        },
+        {
+          "filename": "tests/core/distributed_runtime/worker_service_test.cpp",
+          "additions": 45,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/framework/block/cache_tier_manager_test.cpp",
+          "additions": 129,
+          "deletions": 1,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/framework/config/config_json_test.cpp",
+          "additions": 125,
+          "deletions": 17,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/kv_cache/transfer/kv_cache_store_test.cpp",
+          "additions": 435,
+          "deletions": 18,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/transport/transport_codec_test.cpp",
+          "additions": 60,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "vcpkg.json",
+          "additions": 4,
+          "deletions": 0,
+          "module": "vcpkg.json"
+        },
+        {
+          "filename": "xllm/core/common/constants.h",
+          "additions": 2,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/common/global_flags.h",
+          "additions": 1,
+          "deletions": 12,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/common/options.cpp",
+          "additions": 1,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/common/options.h",
+          "additions": 3,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/common/scheduler_task_queue.h",
+          "additions": 4,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/distributed_runtime/distributed_worker_manager.cpp",
+          "additions": 4,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/distributed_runtime/kv_transfer_coordinator.cpp",
+          "additions": 6,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/distributed_runtime/runtime_options_creator.h",
+          "additions": 1,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/distributed_runtime/worker_service.cpp",
+          "additions": 17,
+          "deletions": 9,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/distributed_runtime/worker_service.h",
+          "additions": 8,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/config/kv_cache_store_config.cpp",
+          "additions": 91,
+          "deletions": 51,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/config/kv_cache_store_config.h",
+          "additions": 13,
+          "deletions": 9,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/model/model_input_types.h",
+          "additions": 15,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/block/block_manager.h",
+          "additions": 3,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/block/block_manager_impl.cpp",
+          "additions": 11,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/block/block_manager_impl.h",
+          "additions": 1,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/block/concurrent_block_manager_impl.cpp",
+          "additions": 9,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/block/concurrent_block_manager_impl.h",
+          "additions": 1,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/connector/CMakeLists.txt",
+          "additions": 3,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/connector/global_kv_connector.cpp",
+          "additions": 60,
+          "deletions": 33,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/connector/global_kv_connector.h",
+          "additions": 23,
+          "deletions": 11,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/connector/hierarchy_cache_connector.cpp",
+          "additions": 57,
+          "deletions": 47,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/connector/hierarchy_cache_connector.h",
+          "additions": 1,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/connector/host_kv_connector.cpp",
+          "additions": 119,
+          "deletions": 13,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/connector/host_kv_connector.h",
+          "additions": 17,
+          "deletions": 3,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/connector/host_store_prefetch.cpp",
+          "additions": 77,
+          "deletions": 15,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/connector/kv_cache_lookup_executor.h",
+          "additions": 2,
+          "deletions": 4,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/prefix/prefix_cache.cpp",
+          "additions": 13,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/prefix/prefix_cache.h",
+          "additions": 1,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/transfer/CMakeLists.txt",
+          "additions": 24,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/transfer/hierarchy_kv_transfer.cpp",
+          "additions": 37,
+          "deletions": 16,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/transfer/hierarchy_kv_transfer.h",
+          "additions": 4,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/transfer/kv_cache_store.cpp",
+          "additions": 83,
+          "deletions": 75,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/transfer/kv_cache_store.h",
+          "additions": 10,
+          "deletions": 11,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/transfer/kv_store_backend.cpp",
+          "additions": 70,
+          "deletions": 8,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/transfer/kv_store_backend.h",
+          "additions": 80,
+          "deletions": 27,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/transfer/kv_transport_codec.cpp",
+          "additions": 51,
+          "deletions": 17,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/transfer/lmcache/lmcache_client.cpp",
+          "additions": 422,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/transfer/lmcache/lmcache_client.h",
+          "additions": 101,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/transfer/lmcache/lmcache_lookup.cpp",
+          "additions": 394,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/transfer/lmcache/lmcache_store_backend.cpp",
+          "additions": 489,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/transfer/lmcache/lmcache_store_backend.h",
+          "additions": 30,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/transfer/lmcache/lmcache_transfer.cpp",
+          "additions": 423,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/transfer/lmcache/lmcache_transfer.h",
+          "additions": 96,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/transfer/mooncake_store_backend.cpp",
+          "additions": 46,
+          "deletions": 73,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/transfer/mooncake_store_backend.h",
+          "additions": 8,
+          "deletions": 13,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/transfer/prefetch_result.h",
+          "additions": 14,
+          "deletions": 5,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/options.h",
+          "additions": 3,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/worker_impl.cpp",
+          "additions": 10,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/scheduler/kv_cache_prefetcher.cpp",
+          "additions": 8,
+          "deletions": 12,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/scheduler/kv_cache_prefetcher.h",
+          "additions": 3,
+          "deletions": 2,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/entrypoints/xllm.cpp",
+          "additions": 1,
+          "deletions": 0,
+          "module": "xllm/entrypoints"
+        },
+        {
+          "filename": "xllm/proto/CMakeLists.txt",
+          "additions": 2,
+          "deletions": 0,
+          "module": "xllm/proto"
+        },
+        {
+          "filename": "xllm/proto/kv_cache.proto",
+          "additions": 27,
+          "deletions": 0,
+          "module": "xllm/proto"
+        },
+        {
+          "filename": "xllm/proto/lmcache/CMakeLists.txt",
+          "additions": 34,
+          "deletions": 0,
+          "module": "xllm/proto"
+        },
+        {
+          "filename": "xllm/proto/lmcache/common.proto",
+          "additions": 68,
+          "deletions": 0,
+          "module": "xllm/proto"
+        },
+        {
+          "filename": "xllm/proto/lmcache/engine_driven_service.proto",
+          "additions": 115,
+          "deletions": 0,
+          "module": "xllm/proto"
+        },
+        {
+          "filename": "xllm/proto/lmcache/lookup_service.proto",
+          "additions": 63,
+          "deletions": 0,
+          "module": "xllm/proto"
+        },
+        {
+          "filename": "xllm/proto/lmcache/management_service.proto",
+          "additions": 78,
+          "deletions": 0,
+          "module": "xllm/proto"
+        },
+        {
+          "filename": "xllm/proto/lmcache/p2p_service.proto",
+          "additions": 90,
+          "deletions": 0,
+          "module": "xllm/proto"
+        }
+      ],
+      "tags": [
+        "feature",
+        "graph-runtime",
+        "high-risk",
+        "affects-ascend"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/f8e4188c63eb8be2fff6d7ea0efb1710dbb15b37"
+    },
     {
       "sha": "3a495ed9b6949e9955119add01bb8379b4afd49c",
       "parents": [
