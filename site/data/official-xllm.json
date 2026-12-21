@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T20:52:02.213Z",
+  "generatedAt": "2026-12-21T23:53:26.046Z",
   "repo": {
     "id": "xllm",
     "name": "xllm",
@@ -8,20 +8,20 @@
     "ref": "main"
   },
   "summary": {
-    "commits": 2671,
+    "commits": 2678,
     "contributors": 137,
-    "additions": 1781734,
-    "deletions": 756145,
-    "filesChanged": 46396,
+    "additions": 1784600,
+    "deletions": 756906,
+    "filesChanged": 46471,
     "firstDate": "2025-08-23",
-    "latestDate": "2026-12-20",
+    "latestDate": "2026-12-21",
     "topAuthors": [
       {
         "name": "Tongxuan Liu",
-        "commits": 503,
-        "additions": 228037,
-        "deletions": 142687,
-        "files": 8264
+        "commits": 504,
+        "additions": 228560,
+        "deletions": 142865,
+        "files": 8283
       },
       {
         "name": "Xu Zhang",
@@ -46,10 +46,10 @@
       },
       {
         "name": "PixelFlat",
-        "commits": 94,
-        "additions": 79327,
-        "deletions": 11814,
-        "files": 1288
+        "commits": 96,
+        "additions": 81173,
+        "deletions": 12321,
+        "files": 1319
       },
       {
         "name": "Yingxu Deng",
@@ -104,7 +104,7 @@
     "topModules": [
       {
         "key": "Graph / Runtime",
-        "count": 912
+        "count": 914
       },
       {
         "key": "Inference Engine",
@@ -120,7 +120,7 @@
       },
       {
         "key": "Model Support",
-        "count": 213
+        "count": 217
       },
       {
         "key": "Engineering",
@@ -140,7 +140,7 @@
       },
       {
         "key": "MoE",
-        "count": 50
+        "count": 51
       },
       {
         "key": "Testing",
@@ -154,19 +154,19 @@
     "typeBreakdown": [
       {
         "key": "feature",
-        "count": 726
+        "count": 727
       },
       {
         "key": "bugfix",
-        "count": 689
+        "count": 690
       },
       {
         "key": "refactor",
-        "count": 586
+        "count": 587
       },
       {
         "key": "performance",
-        "count": 486
+        "count": 490
       },
       {
         "key": "test",
@@ -574,7 +574,8 @@
     "2026-12-17",
     "2026-12-18",
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21"
   ],
   "dailySummaries": {
     "2026-06-24": {
@@ -1483,6 +1484,645 @@
     }
   },
   "commits": [
+    {
+      "sha": "9128c762dfb6b490934e627dc0a226956fd28c10",
+      "parents": [
+        "a56fc0333bd7bbec6a662cfb5506f3aa257ad3cf"
+      ],
+      "pr": "3208",
+      "date": "2026-12-21T22:50:39+08:00",
+      "dateKey": "2026-12-21",
+      "author": {
+        "name": "Tongxuan Liu",
+        "email": "tongxuan.ltx@mail.ustc.edu.cn"
+      },
+      "title": "refactor: export cache tables from resolved partition bindings. (#3208)",
+      "type": "performance",
+      "module": "Model Support",
+      "additions": 523,
+      "deletions": 178,
+      "filesChanged": 19,
+      "files": [
+        {
+          "filename": "tests/core/framework/batch/batch_test.cpp",
+          "additions": 108,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/framework/batch/decode_input_builder_test.cpp",
+          "additions": 59,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/layers/mlu/dsa_metadata_builder_mlu_test.cpp",
+          "additions": 24,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/layers/npu_torch/deepseek_v4_indexer_tests.cpp",
+          "additions": 79,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/transport/shared_memory_input_test.cpp",
+          "additions": 52,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/python/test_decode_acl_graph.py",
+          "additions": 3,
+          "deletions": 2,
+          "module": "tests/python"
+        },
+        {
+          "filename": "tests/python/test_decode_acl_graph_empty_dp.py",
+          "additions": 5,
+          "deletions": 3,
+          "module": "tests/python"
+        },
+        {
+          "filename": "tests/python/test_deepseek_v41_model.py",
+          "additions": 23,
+          "deletions": 5,
+          "module": "tests/python"
+        },
+        {
+          "filename": "xllm/core/framework/batch/CMakeLists.txt",
+          "additions": 1,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/batch/decode_input_builder.cpp",
+          "additions": 39,
+          "deletions": 36,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/batch/decode_input_builder.h",
+          "additions": 7,
+          "deletions": 3,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/batch/forward_input_builder.cpp",
+          "additions": 69,
+          "deletions": 62,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/batch/forward_input_builder.h",
+          "additions": 9,
+          "deletions": 4,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/model/seq_lens.h",
+          "additions": 0,
+          "deletions": 11,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/model_context/model_context.cpp",
+          "additions": 4,
+          "deletions": 3,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/layout/cache_table_layout.h",
+          "additions": 2,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/layers/mlu/deepseek_v4/dsa_metadata_builder_mlu.cpp",
+          "additions": 21,
+          "deletions": 34,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/python/attention/csa2_attention.py",
+          "additions": 7,
+          "deletions": 6,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/model_executor/runners/decode_acl_graph.py",
+          "additions": 11,
+          "deletions": 9,
+          "module": "xllm/python"
+        }
+      ],
+      "tags": [
+        "performance",
+        "model-support",
+        "medium-risk"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/9128c762dfb6b490934e627dc0a226956fd28c10"
+    },
+    {
+      "sha": "a56fc0333bd7bbec6a662cfb5506f3aa257ad3cf",
+      "parents": [
+        "55053bbccbd418eb409adf4a2a6cbea5cc082b20"
+      ],
+      "pr": "3205",
+      "date": "2026-12-21T22:47:12+08:00",
+      "dateKey": "2026-12-21",
+      "author": {
+        "name": "PixelFlat",
+        "email": "329975279+PixelFlat@users.noreply.github.com"
+      },
+      "title": "feat: enable multimodal DeepSeek V4.1 Flash generation. (#3205)",
+      "type": "feature",
+      "module": "Model Support",
+      "additions": 1368,
+      "deletions": 55,
+      "filesChanged": 27,
+      "files": [
+        {
+          "filename": "docs/src/content/docs/en/basic_usage/anthropic_api.md",
+          "additions": 29,
+          "deletions": 4,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/en/cookbook/autoregressive_models/deepseek/deepseek_v4_1_flash.md",
+          "additions": 6,
+          "deletions": 0,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/zh/basic_usage/anthropic_api.md",
+          "additions": 29,
+          "deletions": 4,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/zh/cookbook/autoregressive_models/deepseek/deepseek_v4_1_flash.md",
+          "additions": 6,
+          "deletions": 0,
+          "module": "docs/src"
+        },
+        {
+          "filename": "tests/api_service/anthropic_request_utils_test.cpp",
+          "additions": 140,
+          "deletions": 0,
+          "module": "tests/api_service"
+        },
+        {
+          "filename": "tests/core/framework/chat_template/chat_template_test.cpp",
+          "additions": 31,
+          "deletions": 4,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/framework/request/vlm_request_factory_test.cpp",
+          "additions": 200,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/python/test_deepseek_v41_model.py",
+          "additions": 99,
+          "deletions": 0,
+          "module": "tests/python"
+        },
+        {
+          "filename": "xllm-service/xllm_service/chat_template/CMakeLists.txt",
+          "additions": 1,
+          "deletions": 0,
+          "module": "xllm-service/xllm_service"
+        },
+        {
+          "filename": "xllm/api_service/anthropic_request_utils.cpp",
+          "additions": 9,
+          "deletions": 3,
+          "module": "xllm/api_service"
+        },
+        {
+          "filename": "xllm/core/framework/chat_template/CMakeLists.txt",
+          "additions": 2,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/chat_template/chat_template.h",
+          "additions": 4,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/chat_template/deepseek_v41_chat_template.cpp",
+          "additions": 49,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/chat_template/deepseek_v41_chat_template.h",
+          "additions": 36,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/chat_template/deepseek_v4_chat_template.cpp",
+          "additions": 85,
+          "deletions": 28,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/chat_template/deepseek_v4_chat_template.h",
+          "additions": 19,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/chat_template/native_chat_template.cpp",
+          "additions": 6,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/model/model_args.h",
+          "additions": 2,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/request/vlm_request_factory.cpp",
+          "additions": 19,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/models/llm/deepseek_v41.h",
+          "additions": 11,
+          "deletions": 0,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/llm/py_causal_lm.cpp",
+          "additions": 4,
+          "deletions": 0,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/processors/CMakeLists.txt",
+          "additions": 2,
+          "deletions": 0,
+          "module": "xllm/processors"
+        },
+        {
+          "filename": "xllm/processors/deepseek_v41_processor.cpp",
+          "additions": 231,
+          "deletions": 0,
+          "module": "xllm/processors"
+        },
+        {
+          "filename": "xllm/processors/deepseek_v41_processor.h",
+          "additions": 57,
+          "deletions": 0,
+          "module": "xllm/processors"
+        },
+        {
+          "filename": "xllm/python/models/deepseek_v4.py",
+          "additions": 27,
+          "deletions": 4,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/models/deepseek_v41.py",
+          "additions": 47,
+          "deletions": 5,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/models/deepseek_v41_vl.py",
+          "additions": 217,
+          "deletions": 0,
+          "module": "xllm/python"
+        }
+      ],
+      "tags": [
+        "feature",
+        "model-support",
+        "high-risk"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/a56fc0333bd7bbec6a662cfb5506f3aa257ad3cf"
+    },
+    {
+      "sha": "55053bbccbd418eb409adf4a2a6cbea5cc082b20",
+      "parents": [
+        "61312bbec5a9516733310d45e64deb10e4b69afb"
+      ],
+      "pr": "3190",
+      "date": "2026-12-21T21:10:56+08:00",
+      "dateKey": "2026-12-21",
+      "author": {
+        "name": "hswsplendid",
+        "email": "105725724+hswsplendid@users.noreply.github.com"
+      },
+      "title": "perf: support configurable video VAE decode precision for Wan I2V and MiniMax-H3. (#3190)",
+      "type": "performance",
+      "module": "Model Support",
+      "additions": 310,
+      "deletions": 41,
+      "filesChanged": 17,
+      "files": [
+        {
+          "filename": "docs/src/content/docs/en/cli_reference.md",
+          "additions": 1,
+          "deletions": 1,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/en/cookbook/diffusion_models/minimax/minimax_h3.md",
+          "additions": 5,
+          "deletions": 3,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/zh/cli_reference.md",
+          "additions": 1,
+          "deletions": 1,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/zh/cookbook/diffusion_models/minimax/minimax_h3.md",
+          "additions": 4,
+          "deletions": 3,
+          "module": "docs/src"
+        },
+        {
+          "filename": "tests/core/framework/config/config_json_test.cpp",
+          "additions": 45,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/models/model_registry_test.cpp",
+          "additions": 71,
+          "deletions": 0,
+          "module": "tests/models"
+        },
+        {
+          "filename": "tests/python/test_wan_vae.py",
+          "additions": 66,
+          "deletions": 6,
+          "module": "tests/python"
+        },
+        {
+          "filename": "xllm/core/framework/config/dit_config.cpp",
+          "additions": 36,
+          "deletions": 9,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/config/dit_config.h",
+          "additions": 2,
+          "deletions": 3,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/entrypoints/xllm.cpp",
+          "additions": 4,
+          "deletions": 0,
+          "module": "xllm/entrypoints"
+        },
+        {
+          "filename": "xllm/models/dit/dit_model_policy.cpp",
+          "additions": 22,
+          "deletions": 6,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/dit/dit_model_policy.h",
+          "additions": 5,
+          "deletions": 0,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/dit/py_dit_model.cpp",
+          "additions": 4,
+          "deletions": 1,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/model_registry.cpp",
+          "additions": 2,
+          "deletions": 0,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/python/dit/models/vaes/wan_vae.py",
+          "additions": 33,
+          "deletions": 6,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/dit/pipelines/minimax_h3.py",
+          "additions": 3,
+          "deletions": 1,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/dit/pipelines/wan_i2v.py",
+          "additions": 6,
+          "deletions": 1,
+          "module": "xllm/python"
+        }
+      ],
+      "tags": [
+        "performance",
+        "model-support",
+        "medium-risk",
+        "affects-ascend"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/55053bbccbd418eb409adf4a2a6cbea5cc082b20"
+    },
+    {
+      "sha": "61312bbec5a9516733310d45e64deb10e4b69afb",
+      "parents": [
+        "f9272939f3e5cb2539b3ac1636ceb6985d19a8a1"
+      ],
+      "pr": "3207",
+      "date": "2026-12-21T21:02:59+08:00",
+      "dateKey": "2026-12-21",
+      "author": {
+        "name": "AII",
+        "email": "aii1275438796@gmail.com"
+      },
+      "title": "perf: overlap Wan RainFusion attention with SP exchange. (#3207)",
+      "type": "performance",
+      "module": "Graph / Runtime",
+      "additions": 119,
+      "deletions": 2,
+      "filesChanged": 3,
+      "files": [
+        {
+          "filename": "tests/python/test_wan_i2v_attention.py",
+          "additions": 19,
+          "deletions": 0,
+          "module": "tests/python"
+        },
+        {
+          "filename": "xllm-kernel/python/xllm_kernel/ops/attention/rainfusion/mindiesd.py",
+          "additions": 73,
+          "deletions": 1,
+          "module": "xllm-kernel/python"
+        },
+        {
+          "filename": "xllm/python/dit/models/transformers/wan_i2v.py",
+          "additions": 27,
+          "deletions": 1,
+          "module": "xllm/python"
+        }
+      ],
+      "tags": [
+        "performance",
+        "graph-runtime",
+        "affects-ascend"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/61312bbec5a9516733310d45e64deb10e4b69afb"
+    },
+    {
+      "sha": "f9272939f3e5cb2539b3ac1636ceb6985d19a8a1",
+      "parents": [
+        "1c10aefc348649b6826b5593ee05ccb74febb805"
+      ],
+      "pr": "3171",
+      "date": "2026-12-21T17:10:33+08:00",
+      "dateKey": "2026-12-21",
+      "author": {
+        "name": "hswsplendid",
+        "email": "105725724+hswsplendid@users.noreply.github.com"
+      },
+      "title": "refactor: unify MindIE-SD operator setup for DiT attention. (#3171)",
+      "type": "refactor",
+      "module": "Graph / Runtime",
+      "additions": 15,
+      "deletions": 15,
+      "filesChanged": 3,
+      "files": [
+        {
+          "filename": "tests/python/test_wan_i2v_attention.py",
+          "additions": 2,
+          "deletions": 2,
+          "module": "tests/python"
+        },
+        {
+          "filename": "xllm/core/platform/npu/startup.cpp",
+          "additions": 5,
+          "deletions": 4,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/python/__init__.py",
+          "additions": 8,
+          "deletions": 9,
+          "module": "xllm/python"
+        }
+      ],
+      "tags": [
+        "refactor",
+        "graph-runtime",
+        "affects-ascend"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/f9272939f3e5cb2539b3ac1636ceb6985d19a8a1"
+    },
+    {
+      "sha": "1c10aefc348649b6826b5593ee05ccb74febb805",
+      "parents": [
+        "b5b31c7cc9d5ef8fa516ef7a2382018eaf44bb36"
+      ],
+      "pr": "3204",
+      "date": "2026-12-21T16:08:23+08:00",
+      "dateKey": "2026-12-21",
+      "author": {
+        "name": "PixelFlat",
+        "email": "329975279+PixelFlat@users.noreply.github.com"
+      },
+      "title": "bugfix: parse DeepSeek tool call arguments incrementally. (#3204)",
+      "type": "bugfix",
+      "module": "Model Support",
+      "additions": 478,
+      "deletions": 452,
+      "filesChanged": 4,
+      "files": [
+        {
+          "filename": "tests/function_call/deepseekv32_detector_test.cpp",
+          "additions": 174,
+          "deletions": 0,
+          "module": "tests/function_call"
+        },
+        {
+          "filename": "xllm/function_call/CMakeLists.txt",
+          "additions": 1,
+          "deletions": 0,
+          "module": "xllm/function_call"
+        },
+        {
+          "filename": "xllm/function_call/deepseekv32_detector.cpp",
+          "additions": 283,
+          "deletions": 435,
+          "module": "xllm/function_call"
+        },
+        {
+          "filename": "xllm/function_call/deepseekv32_detector.h",
+          "additions": 20,
+          "deletions": 17,
+          "module": "xllm/function_call"
+        }
+      ],
+      "tags": [
+        "bugfix",
+        "model-support",
+        "medium-risk"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/1c10aefc348649b6826b5593ee05ccb74febb805"
+    },
+    {
+      "sha": "b5b31c7cc9d5ef8fa516ef7a2382018eaf44bb36",
+      "parents": [
+        "2d0f773ed76af438edb6faff4e151a5459d94f66"
+      ],
+      "pr": "3203",
+      "date": "2026-12-21T12:46:25+08:00",
+      "dateKey": "2026-12-21",
+      "author": {
+        "name": "AII",
+        "email": "aii1275438796@gmail.com"
+      },
+      "title": "perf: enable MiniMax-H3 token-sharded FFN for TP8 RainFusion and long sequences. (#3203)",
+      "type": "performance",
+      "module": "MoE",
+      "additions": 53,
+      "deletions": 18,
+      "filesChanged": 2,
+      "files": [
+        {
+          "filename": "tests/python/test_minimax_h3_output.py",
+          "additions": 38,
+          "deletions": 0,
+          "module": "tests/python"
+        },
+        {
+          "filename": "xllm/python/dit/models/transformers/minimax_h3.py",
+          "additions": 15,
+          "deletions": 18,
+          "module": "xllm/python"
+        }
+      ],
+      "tags": [
+        "performance",
+        "moe"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/b5b31c7cc9d5ef8fa516ef7a2382018eaf44bb36"
+    },
     {
       "sha": "2d0f773ed76af438edb6faff4e151a5459d94f66",
       "parents": [
