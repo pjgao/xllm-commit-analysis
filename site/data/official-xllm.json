@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T22:36:10.850Z",
+  "generatedAt": "2026-12-23T22:22:59.729Z",
   "repo": {
     "id": "xllm",
     "name": "xllm",
@@ -8,27 +8,27 @@
     "ref": "main"
   },
   "summary": {
-    "commits": 2688,
+    "commits": 2695,
     "contributors": 137,
-    "additions": 1788816,
-    "deletions": 773558,
-    "filesChanged": 46696,
+    "additions": 1791529,
+    "deletions": 774127,
+    "filesChanged": 46761,
     "firstDate": "2025-08-23",
-    "latestDate": "2026-12-22",
+    "latestDate": "2026-12-23",
     "topAuthors": [
       {
         "name": "Tongxuan Liu",
-        "commits": 509,
-        "additions": 229511,
-        "deletions": 143811,
-        "files": 8337
+        "commits": 510,
+        "additions": 229826,
+        "deletions": 144168,
+        "files": 8353
       },
       {
         "name": "Xu Zhang",
-        "commits": 319,
-        "additions": 397407,
-        "deletions": 244027,
-        "files": 6910
+        "commits": 320,
+        "additions": 397616,
+        "deletions": 244114,
+        "files": 6920
       },
       {
         "name": "xllm-org",
@@ -108,15 +108,15 @@
       },
       {
         "key": "Inference Engine",
-        "count": 305
+        "count": 306
       },
       {
         "key": "Spec Decode",
-        "count": 283
+        "count": 285
       },
       {
         "key": "NPU Backend",
-        "count": 245
+        "count": 247
       },
       {
         "key": "Model Support",
@@ -154,11 +154,11 @@
     "typeBreakdown": [
       {
         "key": "feature",
-        "count": 728
+        "count": 733
       },
       {
         "key": "bugfix",
-        "count": 690
+        "count": 691
       },
       {
         "key": "refactor",
@@ -166,7 +166,7 @@
       },
       {
         "key": "performance",
-        "count": 493
+        "count": 494
       },
       {
         "key": "test",
@@ -576,7 +576,8 @@
     "2026-12-19",
     "2026-12-20",
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-23"
   ],
   "dailySummaries": {
     "2026-06-24": {
@@ -1485,6 +1486,586 @@
     }
   },
   "commits": [
+    {
+      "sha": "79503e5be7caeed702716f1d98d03a0482fdcb35",
+      "parents": [
+        "50277cafb94ca8e96a9dd10d481e8442cb8ee9b3"
+      ],
+      "pr": "3228",
+      "date": "2026-12-23T23:58:04+08:00",
+      "dateKey": "2026-12-23",
+      "author": {
+        "name": "oleanderrr",
+        "email": "oleanderr@qq.com"
+      },
+      "title": "bugfix: provide paged block tables for idle MTP prefill ranks. (#3228)",
+      "type": "bugfix",
+      "module": "Spec Decode",
+      "additions": 44,
+      "deletions": 0,
+      "filesChanged": 2,
+      "files": [
+        {
+          "filename": "tests/core/runtime/worker_forward_completion_test.cpp",
+          "additions": 36,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "xllm/core/runtime/speculative_worker_impl.cpp",
+          "additions": 8,
+          "deletions": 0,
+          "module": "xllm/core"
+        }
+      ],
+      "tags": [
+        "bugfix",
+        "spec-decode",
+        "affects-ascend"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/79503e5be7caeed702716f1d98d03a0482fdcb35"
+    },
+    {
+      "sha": "50277cafb94ca8e96a9dd10d481e8442cb8ee9b3",
+      "parents": [
+        "b9f3f6915cb188ef1983e72a5b7819a7b4c3bdd3"
+      ],
+      "pr": "3227",
+      "date": "2026-12-23T23:56:53+08:00",
+      "dateKey": "2026-12-23",
+      "author": {
+        "name": "Xu Zhang",
+        "email": "45782417+XuZhang99@users.noreply.github.com"
+      },
+      "title": "docs: add GLM-5.4 cookbook on Ascend A5. (#3227)",
+      "type": "feature",
+      "module": "NPU Backend",
+      "additions": 209,
+      "deletions": 87,
+      "filesChanged": 10,
+      "files": [
+        {
+          "filename": "README.md",
+          "additions": 1,
+          "deletions": 1,
+          "module": "README.md"
+        },
+        {
+          "filename": "README_zh.md",
+          "additions": 1,
+          "deletions": 1,
+          "module": "README_zh.md"
+        },
+        {
+          "filename": "docs/astro.config.mjs",
+          "additions": 5,
+          "deletions": 0,
+          "module": "docs/astro.config.mjs"
+        },
+        {
+          "filename": "docs/src/content/docs/en/cookbook.md",
+          "additions": 1,
+          "deletions": 1,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/en/cookbook/autoregressive_models/glm/glm_5_4.md",
+          "additions": 100,
+          "deletions": 0,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/en/supported_models.md",
+          "additions": 1,
+          "deletions": 0,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/zh/cookbook.md",
+          "additions": 1,
+          "deletions": 1,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/zh/cookbook/autoregressive_models/glm/glm_5_4.md",
+          "additions": 98,
+          "deletions": 0,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/zh/supported_models.md",
+          "additions": 1,
+          "deletions": 0,
+          "module": "docs/src"
+        },
+        {
+          "filename": "examples/run_glm_54.sh",
+          "additions": 0,
+          "deletions": 83,
+          "module": "examples/run_glm_54.sh"
+        }
+      ],
+      "tags": [
+        "feature",
+        "npu-backend",
+        "medium-risk",
+        "affects-ascend"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/50277cafb94ca8e96a9dd10d481e8442cb8ee9b3"
+    },
+    {
+      "sha": "b9f3f6915cb188ef1983e72a5b7819a7b4c3bdd3",
+      "parents": [
+        "25274fc99c19027678130c08b228a97068fe3e72"
+      ],
+      "pr": "3226",
+      "date": "2026-12-23T22:49:52+08:00",
+      "dateKey": "2026-12-23",
+      "author": {
+        "name": "Mxyzptlk",
+        "email": "140030863+LMxyzptlk@users.noreply.github.com"
+      },
+      "title": "docs: announce GLM-5.4 day-0 support and add an Ascend A5 deployment. (#3226)",
+      "type": "feature",
+      "module": "NPU Backend",
+      "additions": 87,
+      "deletions": 2,
+      "filesChanged": 3,
+      "files": [
+        {
+          "filename": "README.md",
+          "additions": 2,
+          "deletions": 1,
+          "module": "README.md"
+        },
+        {
+          "filename": "README_zh.md",
+          "additions": 2,
+          "deletions": 1,
+          "module": "README_zh.md"
+        },
+        {
+          "filename": "examples/run_glm_54.sh",
+          "additions": 83,
+          "deletions": 0,
+          "module": "examples/run_glm_54.sh"
+        }
+      ],
+      "tags": [
+        "feature",
+        "npu-backend",
+        "affects-ascend"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/b9f3f6915cb188ef1983e72a5b7819a7b4c3bdd3"
+    },
+    {
+      "sha": "25274fc99c19027678130c08b228a97068fe3e72",
+      "parents": [
+        "3cf4860b37063c0f86f94a46dd48b2b8f367a65d"
+      ],
+      "pr": "3156",
+      "date": "2026-12-23T15:52:03+08:00",
+      "dateKey": "2026-12-23",
+      "author": {
+        "name": "9wutong",
+        "email": "112637507+9wutong@users.noreply.github.com"
+      },
+      "title": "feat: support FLUX.1 Fill in the Python DiT backend. (#3156)",
+      "type": "feature",
+      "module": "docs/src",
+      "additions": 232,
+      "deletions": 35,
+      "filesChanged": 7,
+      "files": [
+        {
+          "filename": "docs/src/content/docs/en/cookbook/diffusion_models/flux/flux.md",
+          "additions": 52,
+          "deletions": 1,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/zh/cookbook/diffusion_models/flux/flux.md",
+          "additions": 45,
+          "deletions": 1,
+          "module": "docs/src"
+        },
+        {
+          "filename": "xllm/models/dit/dit_model_policy.cpp",
+          "additions": 35,
+          "deletions": 10,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/dit/pipelines/pipeline_flux_fill.h",
+          "additions": 3,
+          "deletions": 0,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/python/dit/models/transformers/flux.py",
+          "additions": 11,
+          "deletions": 3,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/dit/pipelines/flux.py",
+          "additions": 85,
+          "deletions": 20,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/dit/registry.py",
+          "additions": 1,
+          "deletions": 0,
+          "module": "xllm/python"
+        }
+      ],
+      "tags": [
+        "feature",
+        "docs-src"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/25274fc99c19027678130c08b228a97068fe3e72"
+    },
+    {
+      "sha": "3cf4860b37063c0f86f94a46dd48b2b8f367a65d",
+      "parents": [
+        "5f95ecf68aa477c09e088394f2d72d463e8a01e7"
+      ],
+      "pr": "3202",
+      "date": "2026-12-23T15:08:23+08:00",
+      "dateKey": "2026-12-23",
+      "author": {
+        "name": "liuwenda",
+        "email": "120314491+liuwenda4@users.noreply.github.com"
+      },
+      "title": "feat: support MiniMax-M3.1-Flash W8A8 and DSpark on Ascend A3. (#3202)",
+      "type": "feature",
+      "module": "Spec Decode",
+      "additions": 1234,
+      "deletions": 82,
+      "filesChanged": 20,
+      "files": [
+        {
+          "filename": "docs/astro.config.mjs",
+          "additions": 5,
+          "deletions": 0,
+          "module": "docs/astro.config.mjs"
+        },
+        {
+          "filename": "docs/src/content/docs/en/cookbook/autoregressive_models/minimax/minimax_m3_1_flash.md",
+          "additions": 91,
+          "deletions": 0,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/en/supported_models.md",
+          "additions": 2,
+          "deletions": 0,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/zh/cookbook/autoregressive_models/minimax/minimax_m3_1_flash.md",
+          "additions": 90,
+          "deletions": 0,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/zh/supported_models.md",
+          "additions": 2,
+          "deletions": 0,
+          "module": "docs/src"
+        },
+        {
+          "filename": "xllm-kernel/python/xllm_kernel/ops/attention/msa/__init__.py",
+          "additions": 37,
+          "deletions": 1,
+          "module": "xllm-kernel/python"
+        },
+        {
+          "filename": "xllm-kernel/python/xllm_kernel/ops/attention/msa/_tilelang/qknorm_rope_cache.py",
+          "additions": 309,
+          "deletions": 0,
+          "module": "xllm-kernel/python"
+        },
+        {
+          "filename": "xllm-kernel/python/xllm_kernel/ops/attention/msa/tilelang.py",
+          "additions": 110,
+          "deletions": 1,
+          "module": "xllm-kernel/python"
+        },
+        {
+          "filename": "xllm/core/framework/model_loader/hf_model_config.cpp",
+          "additions": 15,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/speculative/draft_config.cpp",
+          "additions": 3,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/models/llm/minimax_m3.h",
+          "additions": 34,
+          "deletions": 27,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/llm/minimax_m3_dspark.h",
+          "additions": 73,
+          "deletions": 0,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/models.h",
+          "additions": 1,
+          "deletions": 0,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/python/__init__.py",
+          "additions": 2,
+          "deletions": 1,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/layers/minimax_m3_moe.py",
+          "additions": 7,
+          "deletions": 4,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/model_platform_support.py",
+          "additions": 1,
+          "deletions": 0,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/models/minimax_m3.py",
+          "additions": 139,
+          "deletions": 45,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/models/minimax_m3_dspark.py",
+          "additions": 298,
+          "deletions": 0,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/models/minimax_m3_vl.py",
+          "additions": 9,
+          "deletions": 2,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/registry.py",
+          "additions": 6,
+          "deletions": 0,
+          "module": "xllm/python"
+        }
+      ],
+      "tags": [
+        "feature",
+        "spec-decode",
+        "high-risk",
+        "affects-ascend"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/3cf4860b37063c0f86f94a46dd48b2b8f367a65d"
+    },
+    {
+      "sha": "5f95ecf68aa477c09e088394f2d72d463e8a01e7",
+      "parents": [
+        "d99ad9ef337b84938bc80795c2847ffac21c81d5"
+      ],
+      "pr": "3155",
+      "date": "2026-12-23T14:59:41+08:00",
+      "dateKey": "2026-12-23",
+      "author": {
+        "name": "9wutong",
+        "email": "112637507+9wutong@users.noreply.github.com"
+      },
+      "title": "feat: support FLUX.1-dev with the Python DiT backend. (#3155)",
+      "type": "feature",
+      "module": "docs/src",
+      "additions": 592,
+      "deletions": 6,
+      "filesChanged": 7,
+      "files": [
+        {
+          "filename": "docs/src/content/docs/en/cookbook/diffusion_models/flux/flux.md",
+          "additions": 66,
+          "deletions": 3,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/zh/cookbook/diffusion_models/flux/flux.md",
+          "additions": 64,
+          "deletions": 3,
+          "module": "docs/src"
+        },
+        {
+          "filename": "xllm/models/dit/dit_model_policy.cpp",
+          "additions": 84,
+          "deletions": 0,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/dit/pipelines/pipeline_flux.h",
+          "additions": 3,
+          "deletions": 0,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/python/dit/models/transformers/flux.py",
+          "additions": 196,
+          "deletions": 0,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/dit/pipelines/flux.py",
+          "additions": 178,
+          "deletions": 0,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/dit/registry.py",
+          "additions": 1,
+          "deletions": 0,
+          "module": "xllm/python"
+        }
+      ],
+      "tags": [
+        "feature",
+        "docs-src",
+        "medium-risk"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/5f95ecf68aa477c09e088394f2d72d463e8a01e7"
+    },
+    {
+      "sha": "d99ad9ef337b84938bc80795c2847ffac21c81d5",
+      "parents": [
+        "15cad88e37c249bf22715cd888f54dbdb06dab6d"
+      ],
+      "pr": "3219",
+      "date": "2026-12-23T12:01:59+08:00",
+      "dateKey": "2026-12-23",
+      "author": {
+        "name": "Tongxuan Liu",
+        "email": "tongxuan.ltx@mail.ustc.edu.cn"
+      },
+      "title": "refactor: keep prefetch progress in cache coordination. (#3219)",
+      "type": "performance",
+      "module": "Inference Engine",
+      "additions": 315,
+      "deletions": 357,
+      "filesChanged": 16,
+      "files": [
+        {
+          "filename": "tests/core/framework/block/cache_tier_manager_test.cpp",
+          "additions": 140,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/block/CMakeLists.txt",
+          "additions": 0,
+          "deletions": 2,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/block/block_manager.cpp",
+          "additions": 15,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/block/block_manager.h",
+          "additions": 4,
+          "deletions": 10,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/block/block_manager_impl.cpp",
+          "additions": 1,
+          "deletions": 97,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/block/block_manager_impl.h",
+          "additions": 0,
+          "deletions": 7,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/block/composite_block_manager.cpp",
+          "additions": 69,
+          "deletions": 6,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/block/composite_block_manager.h",
+          "additions": 4,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/block/concurrent_block_manager_impl.cpp",
+          "additions": 7,
+          "deletions": 27,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/block/concurrent_block_manager_impl.h",
+          "additions": 3,
+          "deletions": 2,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/block/linear_state_block_manager.cpp",
+          "additions": 0,
+          "deletions": 58,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/block/linear_state_block_manager.h",
+          "additions": 0,
+          "deletions": 9,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/block/sliding_window_block_manager.cpp",
+          "additions": 1,
+          "deletions": 97,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/block/sliding_window_block_manager.h",
+          "additions": 0,
+          "deletions": 3,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/connector/host_kv_connector.cpp",
+          "additions": 2,
+          "deletions": 3,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/connector/host_store_prefetch.cpp",
+          "additions": 69,
+          "deletions": 35,
+          "module": "xllm/core"
+        }
+      ],
+      "tags": [
+        "performance",
+        "inference-engine",
+        "medium-risk"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/d99ad9ef337b84938bc80795c2847ffac21c81d5"
+    },
     {
       "sha": "15cad88e37c249bf22715cd888f54dbdb06dab6d",
       "parents": [
