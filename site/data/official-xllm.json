@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T22:22:59.729Z",
+  "generatedAt": "2026-12-24T22:18:14.256Z",
   "repo": {
     "id": "xllm",
     "name": "xllm",
@@ -8,27 +8,27 @@
     "ref": "main"
   },
   "summary": {
-    "commits": 2695,
+    "commits": 2714,
     "contributors": 137,
-    "additions": 1791529,
-    "deletions": 774127,
-    "filesChanged": 46761,
+    "additions": 1797098,
+    "deletions": 790256,
+    "filesChanged": 47009,
     "firstDate": "2025-08-23",
-    "latestDate": "2026-12-23",
+    "latestDate": "2026-12-24",
     "topAuthors": [
       {
         "name": "Tongxuan Liu",
-        "commits": 510,
-        "additions": 229826,
-        "deletions": 144168,
-        "files": 8353
+        "commits": 514,
+        "additions": 231102,
+        "deletions": 144915,
+        "files": 8409
       },
       {
         "name": "Xu Zhang",
-        "commits": 320,
-        "additions": 397616,
-        "deletions": 244114,
-        "files": 6920
+        "commits": 324,
+        "additions": 398047,
+        "deletions": 255362,
+        "files": 6976
       },
       {
         "name": "xllm-org",
@@ -46,10 +46,10 @@
       },
       {
         "name": "PixelFlat",
-        "commits": 96,
-        "additions": 81173,
-        "deletions": 12321,
-        "files": 1319
+        "commits": 97,
+        "additions": 81853,
+        "deletions": 13451,
+        "files": 1340
       },
       {
         "name": "Yingxu Deng",
@@ -60,10 +60,10 @@
       },
       {
         "name": "wai-bao",
-        "commits": 87,
-        "additions": 57751,
-        "deletions": 121163,
-        "files": 3953
+        "commits": 88,
+        "additions": 58772,
+        "deletions": 123920,
+        "files": 3998
       },
       {
         "name": "Zhiwei Liang",
@@ -104,15 +104,15 @@
     "topModules": [
       {
         "key": "Graph / Runtime",
-        "count": 918
+        "count": 922
       },
       {
         "key": "Inference Engine",
-        "count": 306
+        "count": 309
       },
       {
         "key": "Spec Decode",
-        "count": 285
+        "count": 286
       },
       {
         "key": "NPU Backend",
@@ -120,7 +120,7 @@
       },
       {
         "key": "Model Support",
-        "count": 219
+        "count": 222
       },
       {
         "key": "xllm/core",
@@ -154,19 +154,19 @@
     "typeBreakdown": [
       {
         "key": "feature",
-        "count": 733
+        "count": 736
       },
       {
         "key": "bugfix",
-        "count": 691
+        "count": 693
       },
       {
         "key": "refactor",
-        "count": 593
+        "count": 597
       },
       {
         "key": "performance",
-        "count": 494
+        "count": 503
       },
       {
         "key": "test",
@@ -174,7 +174,7 @@
       },
       {
         "key": "other",
-        "count": 52
+        "count": 53
       },
       {
         "key": "chore",
@@ -577,7 +577,8 @@
     "2026-12-20",
     "2026-12-21",
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
   ],
   "dailySummaries": {
     "2026-06-24": {
@@ -1486,6 +1487,2007 @@
     }
   },
   "commits": [
+    {
+      "sha": "a21952b16f83344720f28a563e74b78aa3f4dd08",
+      "parents": [
+        "a7019319c2e82814373ce9c1af386f52d0efc508"
+      ],
+      "pr": "3244",
+      "date": "2026-12-25T00:17:00+08:00",
+      "dateKey": "2026-12-24",
+      "author": {
+        "name": "Tongxuan Liu",
+        "email": "tongxuan.ltx@mail.ustc.edu.cn"
+      },
+      "title": "feat: map virtual cache pages by tensor byte range. (#3244)",
+      "type": "performance",
+      "module": "Inference Engine",
+      "additions": 468,
+      "deletions": 268,
+      "filesChanged": 7,
+      "files": [
+        {
+          "filename": "tests/core/kv_cache/storage/CMakeLists.txt",
+          "additions": 5,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/kv_cache/storage/vmm_kv_registry_test.cpp",
+          "additions": 163,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/layout/vmm_kv_layout.cpp",
+          "additions": 1,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/storage/vmm_kv_regions.cpp",
+          "additions": 192,
+          "deletions": 174,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/storage/vmm_kv_regions.h",
+          "additions": 49,
+          "deletions": 49,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/storage/vmm_kv_registry.cpp",
+          "additions": 46,
+          "deletions": 40,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/storage/vmm_kv_registry.h",
+          "additions": 12,
+          "deletions": 5,
+          "module": "xllm/core"
+        }
+      ],
+      "tags": [
+        "performance",
+        "inference-engine",
+        "medium-risk"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/a21952b16f83344720f28a563e74b78aa3f4dd08"
+    },
+    {
+      "sha": "a7019319c2e82814373ce9c1af386f52d0efc508",
+      "parents": [
+        "f5ad2f6a63e90330c92f73436ef93e00ecb8569f"
+      ],
+      "pr": "3236",
+      "date": "2026-12-25T00:15:39+08:00",
+      "dateKey": "2026-12-24",
+      "author": {
+        "name": "Xu Zhang",
+        "email": "45782417+XuZhang99@users.noreply.github.com"
+      },
+      "title": "refactor: move MiniMax-H3 media preprocessing to Python. (#3236)",
+      "type": "refactor",
+      "module": "Model Support",
+      "additions": 250,
+      "deletions": 994,
+      "filesChanged": 18,
+      "files": [
+        {
+          "filename": "docs/src/content/docs/en/dev_guide/dit_architecture.md",
+          "additions": 4,
+          "deletions": 1,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/zh/dev_guide/dit_architecture.md",
+          "additions": 3,
+          "deletions": 1,
+          "module": "docs/src"
+        },
+        {
+          "filename": "tests/python/test_minimax_h3_cache_dit.py",
+          "additions": 0,
+          "deletions": 1,
+          "module": "tests/python"
+        },
+        {
+          "filename": "tests/python/test_minimax_h3_w8a8.py",
+          "additions": 0,
+          "deletions": 3,
+          "module": "tests/python"
+        },
+        {
+          "filename": "xllm/core/framework/model/model_args.h",
+          "additions": 1,
+          "deletions": 32,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/models/CMakeLists.txt",
+          "additions": 0,
+          "deletions": 2,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/dit/processors/minimax_h3_audio_processor.h",
+          "additions": 0,
+          "deletions": 75,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/dit/processors/minimax_h3_visual_processor.h",
+          "additions": 0,
+          "deletions": 262,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/dit/processors/vae_image_processor.h",
+          "additions": 0,
+          "deletions": 50,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/dit/py_dit_model.cpp",
+          "additions": 0,
+          "deletions": 63,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/dit/utils/lanczos_resample.cpp",
+          "additions": 0,
+          "deletions": 292,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/dit/utils/lanczos_resample.h",
+          "additions": 0,
+          "deletions": 29,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/dit/utils/util.h",
+          "additions": 0,
+          "deletions": 36,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/npu_model_metadata.h",
+          "additions": 2,
+          "deletions": 27,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/python/dit/models/vaes/minimax_h3_vae.py",
+          "additions": 8,
+          "deletions": 106,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/dit/pipelines/minimax_h3.py",
+          "additions": 3,
+          "deletions": 14,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/dit/stages/__init__.py",
+          "additions": 16,
+          "deletions": 0,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/dit/stages/minimax_h3_media.py",
+          "additions": 213,
+          "deletions": 0,
+          "module": "xllm/python"
+        }
+      ],
+      "tags": [
+        "refactor",
+        "model-support",
+        "medium-risk"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/a7019319c2e82814373ce9c1af386f52d0efc508"
+    },
+    {
+      "sha": "f5ad2f6a63e90330c92f73436ef93e00ecb8569f",
+      "parents": [
+        "b2d155c8deadbdeea163a6b19ac7b3884ff66f1d"
+      ],
+      "pr": "3223",
+      "date": "2026-12-24T23:42:58+08:00",
+      "dateKey": "2026-12-24",
+      "author": {
+        "name": "wai-bao",
+        "email": "325023965+wai-bao@users.noreply.github.com"
+      },
+      "title": "refactor: remove native DSpark model support. (#3223)",
+      "type": "refactor",
+      "module": "Graph / Runtime",
+      "additions": 1021,
+      "deletions": 2757,
+      "filesChanged": 45,
+      "files": [
+        {
+          "filename": "docs/src/content/docs/en/cookbook/autoregressive_models/deepseek/deepseek_v4.md",
+          "additions": 5,
+          "deletions": 0,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/zh/cookbook/autoregressive_models/deepseek/deepseek_v4.md",
+          "additions": 4,
+          "deletions": 0,
+          "module": "docs/src"
+        },
+        {
+          "filename": "tests/core/common/options_test.cpp",
+          "additions": 31,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/layers/mlu/deepseek_v4_attention_test.cpp",
+          "additions": 0,
+          "deletions": 28,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/layers/mlu/deepseek_v4_decoder_layer_test.cpp",
+          "additions": 0,
+          "deletions": 4,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/layers/npu_torch/CMakeLists.txt",
+          "additions": 1,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/runtime/acl_graph_executor_test.cpp",
+          "additions": 3,
+          "deletions": 53,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/runtime/options_test.cpp",
+          "additions": 12,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/runtime/py_executor_kv_load_test.cpp",
+          "additions": 8,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/models/model_registry_test.cpp",
+          "additions": 0,
+          "deletions": 23,
+          "module": "tests/models"
+        },
+        {
+          "filename": "tests/python/test_qwen3_dflash.py",
+          "additions": 8,
+          "deletions": 1,
+          "module": "tests/python"
+        },
+        {
+          "filename": "xllm/core/common/options.cpp",
+          "additions": 8,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/config/speculative_config.cpp",
+          "additions": 10,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/config/speculative_config.h",
+          "additions": 4,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/model/causal_lm.h",
+          "additions": 0,
+          "deletions": 67,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/model/model_traits.h",
+          "additions": 0,
+          "deletions": 24,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/layers/common/dsa_metadata.h",
+          "additions": 1,
+          "deletions": 12,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/layers/deepseek_v4_decoder_layer.cpp",
+          "additions": 3,
+          "deletions": 20,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/layers/deepseek_v4_decoder_layer.h",
+          "additions": 0,
+          "deletions": 6,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/layers/npu_torch/deepseek_sparse_attention.cpp",
+          "additions": 75,
+          "deletions": 197,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/layers/npu_torch/deepseek_sparse_attention.h",
+          "additions": 5,
+          "deletions": 19,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/layers/npu_torch/deepseek_v4_cp_context.h",
+          "additions": 81,
+          "deletions": 147,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/layers/npu_torch/deepseek_v4_indexer.cpp",
+          "additions": 1,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/dflash2_worker_impl.cpp",
+          "additions": 20,
+          "deletions": 27,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/dflash2_worker_impl.h",
+          "additions": 2,
+          "deletions": 4,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/dflash_worker_impl.cpp",
+          "additions": 53,
+          "deletions": 75,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/dflash_worker_impl.h",
+          "additions": 2,
+          "deletions": 7,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/dspark_worker_impl.cpp",
+          "additions": 53,
+          "deletions": 66,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/dspark_worker_impl.h",
+          "additions": 9,
+          "deletions": 3,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/executor.cpp",
+          "additions": 17,
+          "deletions": 24,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/executor.h",
+          "additions": 4,
+          "deletions": 3,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/executor_impl.h",
+          "additions": 5,
+          "deletions": 8,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/llm_worker_impl.cpp",
+          "additions": 2,
+          "deletions": 2,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/llm_worker_impl.h",
+          "additions": 1,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/options.cpp",
+          "additions": 4,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/py_executor_impl.cpp",
+          "additions": 22,
+          "deletions": 20,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/py_executor_impl.h",
+          "additions": 6,
+          "deletions": 5,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/models/llm/deepseek_v4.h",
+          "additions": 476,
+          "deletions": 1038,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/llm/deepseek_v4_dspark.h",
+          "additions": 0,
+          "deletions": 232,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/llm/deepseek_v4_mtp.h",
+          "additions": 76,
+          "deletions": 481,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/llm/dspark_markov_head.h",
+          "additions": 0,
+          "deletions": 85,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/llm/dspark_weight_source.h",
+          "additions": 0,
+          "deletions": 54,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/llm/py_causal_lm.cpp",
+          "additions": 5,
+          "deletions": 13,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/llm/py_causal_lm.h",
+          "additions": 4,
+          "deletions": 5,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/models.h",
+          "additions": 0,
+          "deletions": 1,
+          "module": "xllm/models"
+        }
+      ],
+      "tags": [
+        "refactor",
+        "graph-runtime",
+        "high-risk",
+        "affects-ascend"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/f5ad2f6a63e90330c92f73436ef93e00ecb8569f"
+    },
+    {
+      "sha": "b2d155c8deadbdeea163a6b19ac7b3884ff66f1d",
+      "parents": [
+        "50cf907834d74b61190334b08c97d9ea1a338a7f"
+      ],
+      "pr": "3242",
+      "date": "2026-12-24T22:46:46+08:00",
+      "dateKey": "2026-12-24",
+      "author": {
+        "name": "Xu Zhang",
+        "email": "45782417+XuZhang99@users.noreply.github.com"
+      },
+      "title": "release: update xllm release version to v0.13.0. (#3242)",
+      "type": "other",
+      "module": "RELEASE.md",
+      "additions": 59,
+      "deletions": 1,
+      "filesChanged": 2,
+      "files": [
+        {
+          "filename": "RELEASE.md",
+          "additions": 58,
+          "deletions": 0,
+          "module": "RELEASE.md"
+        },
+        {
+          "filename": "version.txt",
+          "additions": 1,
+          "deletions": 1,
+          "module": "version.txt"
+        }
+      ],
+      "tags": [
+        "other",
+        "release-md"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/b2d155c8deadbdeea163a6b19ac7b3884ff66f1d"
+    },
+    {
+      "sha": "50cf907834d74b61190334b08c97d9ea1a338a7f",
+      "parents": [
+        "eb0141ff039c357d39833b18a452934abefb34a5"
+      ],
+      "pr": "3193",
+      "date": "2026-12-24T21:26:50+08:00",
+      "dateKey": "2026-12-24",
+      "author": {
+        "name": "PixelFlat",
+        "email": "329975279+PixelFlat@users.noreply.github.com"
+      },
+      "title": "perf: reduce DeepSeek V4.1 Flash decode latency on Ascend. (#3193)",
+      "type": "performance",
+      "module": "Spec Decode",
+      "additions": 680,
+      "deletions": 1130,
+      "filesChanged": 21,
+      "files": [
+        {
+          "filename": "tests/core/framework/speculative/embedding_cache_test.cpp",
+          "additions": 20,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/runtime/worker_forward_completion_test.cpp",
+          "additions": 50,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/python/test_decode_acl_graph.py",
+          "additions": 8,
+          "deletions": 1,
+          "module": "tests/python"
+        },
+        {
+          "filename": "xllm-kernel/csrc/ascendc/hc_post/op_kernel/hc_post_d_split.h",
+          "additions": 166,
+          "deletions": 148,
+          "module": "xllm-kernel/csrc"
+        },
+        {
+          "filename": "xllm-kernel/csrc/ascendc/hc_post/op_kernel/xllm_kernel_hc_post.cpp",
+          "additions": 6,
+          "deletions": 0,
+          "module": "xllm-kernel/csrc"
+        },
+        {
+          "filename": "xllm-kernel/csrc/ascendc/hc_pre_va/op_host/hc_pre_va_tiling.cpp",
+          "additions": 10,
+          "deletions": 159,
+          "module": "xllm-kernel/csrc"
+        },
+        {
+          "filename": "xllm-kernel/csrc/ascendc/hc_pre_va/op_host/hc_pre_va_tiling.h",
+          "additions": 0,
+          "deletions": 1,
+          "module": "xllm-kernel/csrc"
+        },
+        {
+          "filename": "xllm-kernel/csrc/ascendc/hc_pre_va/op_kernel/hc_pre_va_m_k_split_core.h",
+          "additions": 54,
+          "deletions": 591,
+          "module": "xllm-kernel/csrc"
+        },
+        {
+          "filename": "xllm-kernel/csrc/ascendc/quant_lightning_indexer_v2_va/op_kernel/arch22/quant_lightning_indexer_v2_va_service_vector_arch22.h",
+          "additions": 146,
+          "deletions": 186,
+          "module": "xllm-kernel/csrc"
+        },
+        {
+          "filename": "xllm/core/framework/speculative/CMakeLists.txt",
+          "additions": 1,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/speculative/embedding_cache.cpp",
+          "additions": 56,
+          "deletions": 2,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/speculative/embedding_cache.h",
+          "additions": 32,
+          "deletions": 2,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/dflash2_worker_impl.cpp",
+          "additions": 3,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/dflash_worker_impl.cpp",
+          "additions": 10,
+          "deletions": 6,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/dflash_worker_impl.h",
+          "additions": 2,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/dspark_worker_impl.cpp",
+          "additions": 90,
+          "deletions": 26,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/dspark_worker_impl.h",
+          "additions": 1,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/py_executor_impl.cpp",
+          "additions": 4,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/transport/packed_forward_codec.cpp",
+          "additions": 5,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/python/model_executor/runners/decode_acl_graph.py",
+          "additions": 8,
+          "deletions": 3,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/models/deepseek_v41.py",
+          "additions": 8,
+          "deletions": 0,
+          "module": "xllm/python"
+        }
+      ],
+      "tags": [
+        "performance",
+        "spec-decode",
+        "high-risk",
+        "affects-ascend"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/50cf907834d74b61190334b08c97d9ea1a338a7f"
+    },
+    {
+      "sha": "eb0141ff039c357d39833b18a452934abefb34a5",
+      "parents": [
+        "12db4d98f181315e00b6b03ae9715264340c8fb5"
+      ],
+      "pr": "3240",
+      "date": "2026-12-24T21:15:08+08:00",
+      "dateKey": "2026-12-24",
+      "author": {
+        "name": "hswsplendid",
+        "email": "105725724+hswsplendid@users.noreply.github.com"
+      },
+      "title": "perf: reduce redundant computation and memory usage in wan i2v. (#3240)",
+      "type": "performance",
+      "module": "tests/python",
+      "additions": 269,
+      "deletions": 30,
+      "filesChanged": 6,
+      "files": [
+        {
+          "filename": "tests/python/test_wan_i2v_cache_dit.py",
+          "additions": 14,
+          "deletions": 1,
+          "module": "tests/python"
+        },
+        {
+          "filename": "tests/python/test_wan_i2v_patch_embedding.py",
+          "additions": 77,
+          "deletions": 0,
+          "module": "tests/python"
+        },
+        {
+          "filename": "tests/python/test_wan_vae.py",
+          "additions": 60,
+          "deletions": 9,
+          "module": "tests/python"
+        },
+        {
+          "filename": "xllm/python/dit/models/transformers/wan_i2v.py",
+          "additions": 30,
+          "deletions": 11,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/dit/models/vaes/wan_vae.py",
+          "additions": 71,
+          "deletions": 6,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/dit/pipelines/wan_i2v.py",
+          "additions": 17,
+          "deletions": 3,
+          "module": "xllm/python"
+        }
+      ],
+      "tags": [
+        "performance",
+        "tests-python"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/eb0141ff039c357d39833b18a452934abefb34a5"
+    },
+    {
+      "sha": "12db4d98f181315e00b6b03ae9715264340c8fb5",
+      "parents": [
+        "b86c5fda8f0b664cb0196c38fdf54262bff4361c"
+      ],
+      "pr": "3241",
+      "date": "2026-12-24T20:56:34+08:00",
+      "dateKey": "2026-12-24",
+      "author": {
+        "name": "Tongxuan Liu",
+        "email": "tongxuan.ltx@mail.ustc.edu.cn"
+      },
+      "title": "refactor: bind virtual cache tensors by owner and layer. (#3241)",
+      "type": "performance",
+      "module": "Graph / Runtime",
+      "additions": 430,
+      "deletions": 170,
+      "filesChanged": 9,
+      "files": [
+        {
+          "filename": "tests/core/kv_cache/storage/CMakeLists.txt",
+          "additions": 2,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/kv_cache/storage/vmm_kv_registry_test.cpp",
+          "additions": 170,
+          "deletions": 40,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/kv_cache/transfer/vmm_hierarchy_kv_transfer_test.cpp",
+          "additions": 6,
+          "deletions": 2,
+          "module": "tests/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/storage/CMakeLists.txt",
+          "additions": 1,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/storage/vmm_kv_registry.cpp",
+          "additions": 108,
+          "deletions": 43,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/storage/vmm_kv_registry.h",
+          "additions": 50,
+          "deletions": 7,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/storage/vmm_kv_tensor_allocator.cpp",
+          "additions": 75,
+          "deletions": 69,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/storage/vmm_kv_tensor_allocator.h",
+          "additions": 15,
+          "deletions": 4,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/worker_impl.cpp",
+          "additions": 3,
+          "deletions": 5,
+          "module": "xllm/core"
+        }
+      ],
+      "tags": [
+        "performance",
+        "graph-runtime",
+        "medium-risk",
+        "affects-ascend"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/12db4d98f181315e00b6b03ae9715264340c8fb5"
+    },
+    {
+      "sha": "b86c5fda8f0b664cb0196c38fdf54262bff4361c",
+      "parents": [
+        "0cccb54952b6a9dc35c13c3cc8918a35f0f4c55a"
+      ],
+      "pr": "3239",
+      "date": "2026-12-24T18:55:17+08:00",
+      "dateKey": "2026-12-24",
+      "author": {
+        "name": "Tongxuan Liu",
+        "email": "tongxuan.ltx@mail.ustc.edu.cn"
+      },
+      "title": "refactor: separate cache retention from virtual memory placement. (#3239)",
+      "type": "performance",
+      "module": "Inference Engine",
+      "additions": 177,
+      "deletions": 90,
+      "filesChanged": 11,
+      "files": [
+        {
+          "filename": "tests/core/distributed_runtime/kv_capacity_planner_test.cpp",
+          "additions": 44,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/kv_cache/layout/vmm_kv_layout_test.cpp",
+          "additions": 24,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "xllm/core/distributed_runtime/kv_capacity_planner.cpp",
+          "additions": 7,
+          "deletions": 8,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/layout/cache_allocation_row.h",
+          "additions": 8,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/layout/cache_layout_types.h",
+          "additions": 3,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/layout/model_cache_layout.cpp",
+          "additions": 1,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/layout/vmm_kv_layout.cpp",
+          "additions": 46,
+          "deletions": 28,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/layout/vmm_kv_layout.h",
+          "additions": 7,
+          "deletions": 2,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/storage/kv_cache_create_options.cpp",
+          "additions": 9,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/storage/kv_cache_create_options.h",
+          "additions": 3,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/storage/kv_cache_tensor_factory.cpp",
+          "additions": 25,
+          "deletions": 50,
+          "module": "xllm/core"
+        }
+      ],
+      "tags": [
+        "performance",
+        "inference-engine",
+        "medium-risk"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/b86c5fda8f0b664cb0196c38fdf54262bff4361c"
+    },
+    {
+      "sha": "0cccb54952b6a9dc35c13c3cc8918a35f0f4c55a",
+      "parents": [
+        "6931cea8da626857c83568b1a7720d830d26baec"
+      ],
+      "pr": "3238",
+      "date": "2026-12-24T18:41:16+08:00",
+      "dateKey": "2026-12-24",
+      "author": {
+        "name": "AII",
+        "email": "aii1275438796@gmail.com"
+      },
+      "title": "feat: return synchronous MiniMax-H3 video generations as MP4. (#3238)",
+      "type": "feature",
+      "module": "Model Support",
+      "additions": 210,
+      "deletions": 32,
+      "filesChanged": 5,
+      "files": [
+        {
+          "filename": "docs/src/content/docs/en/cookbook/diffusion_models/minimax/minimax_h3.md",
+          "additions": 14,
+          "deletions": 3,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/zh/cookbook/diffusion_models/minimax/minimax_h3.md",
+          "additions": 13,
+          "deletions": 3,
+          "module": "docs/src"
+        },
+        {
+          "filename": "tests/api_service/mm_service_utils_test.cpp",
+          "additions": 39,
+          "deletions": 0,
+          "module": "tests/api_service"
+        },
+        {
+          "filename": "xllm/api_service/video_jobs_service.cpp",
+          "additions": 111,
+          "deletions": 26,
+          "module": "xllm/api_service"
+        },
+        {
+          "filename": "xllm/api_service/video_jobs_service.h",
+          "additions": 33,
+          "deletions": 0,
+          "module": "xllm/api_service"
+        }
+      ],
+      "tags": [
+        "feature",
+        "model-support"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/0cccb54952b6a9dc35c13c3cc8918a35f0f4c55a"
+    },
+    {
+      "sha": "6931cea8da626857c83568b1a7720d830d26baec",
+      "parents": [
+        "ae34ea1b42f21c4f7741be762d73a4510cdeac9e"
+      ],
+      "pr": "3237",
+      "date": "2026-12-24T18:39:51+08:00",
+      "dateKey": "2026-12-24",
+      "author": {
+        "name": "AII",
+        "email": "aii1275438796@gmail.com"
+      },
+      "title": "bugfix: reserve a concurrency slot for legacy video generation. (#3237)",
+      "type": "bugfix",
+      "module": "tests/api_service",
+      "additions": 91,
+      "deletions": 19,
+      "filesChanged": 3,
+      "files": [
+        {
+          "filename": "tests/api_service/request_id_test.cpp",
+          "additions": 51,
+          "deletions": 0,
+          "module": "tests/api_service"
+        },
+        {
+          "filename": "xllm/api_service/non_stream_call.h",
+          "additions": 20,
+          "deletions": 0,
+          "module": "xllm/api_service"
+        },
+        {
+          "filename": "xllm/api_service/video_generation_service_impl.cpp",
+          "additions": 20,
+          "deletions": 19,
+          "module": "xllm/api_service"
+        }
+      ],
+      "tags": [
+        "bugfix",
+        "tests-api-service"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/6931cea8da626857c83568b1a7720d830d26baec"
+    },
+    {
+      "sha": "ae34ea1b42f21c4f7741be762d73a4510cdeac9e",
+      "parents": [
+        "397931f75c3922fe7fb0693b555f86c2b8da2b4a"
+      ],
+      "pr": "3232",
+      "date": "2026-12-24T17:39:48+08:00",
+      "dateKey": "2026-12-24",
+      "author": {
+        "name": "AII",
+        "email": "aii1275438796@gmail.com"
+      },
+      "title": "perf: reuse static cross-attention KV by default in Wan2.1 I2V. (#3232)",
+      "type": "performance",
+      "module": "docs/src",
+      "additions": 298,
+      "deletions": 56,
+      "filesChanged": 5,
+      "files": [
+        {
+          "filename": "docs/src/content/docs/en/cookbook/diffusion_models/wan/wan2_1.md",
+          "additions": 9,
+          "deletions": 0,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/zh/cookbook/diffusion_models/wan/wan2_1.md",
+          "additions": 7,
+          "deletions": 0,
+          "module": "docs/src"
+        },
+        {
+          "filename": "tests/python/test_wan_i2v_cache_dit.py",
+          "additions": 167,
+          "deletions": 1,
+          "module": "tests/python"
+        },
+        {
+          "filename": "xllm/python/dit/models/transformers/wan_i2v.py",
+          "additions": 92,
+          "deletions": 41,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/dit/pipelines/wan_i2v.py",
+          "additions": 23,
+          "deletions": 14,
+          "module": "xllm/python"
+        }
+      ],
+      "tags": [
+        "performance",
+        "docs-src",
+        "medium-risk"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/ae34ea1b42f21c4f7741be762d73a4510cdeac9e"
+    },
+    {
+      "sha": "397931f75c3922fe7fb0693b555f86c2b8da2b4a",
+      "parents": [
+        "41680274ac1e0a8065fa5b73e9348f82cfb91516"
+      ],
+      "pr": "3229",
+      "date": "2026-12-24T17:38:37+08:00",
+      "dateKey": "2026-12-24",
+      "author": {
+        "name": "AII",
+        "email": "aii1275438796@gmail.com"
+      },
+      "title": "bugfix: reject Wan I2V requests with too few latent rows for VAE ranks. (#3229)",
+      "type": "bugfix",
+      "module": "tests/models",
+      "additions": 58,
+      "deletions": 4,
+      "filesChanged": 3,
+      "files": [
+        {
+          "filename": "tests/models/model_registry_test.cpp",
+          "additions": 37,
+          "deletions": 0,
+          "module": "tests/models"
+        },
+        {
+          "filename": "xllm/models/dit/dit_model_policy.cpp",
+          "additions": 18,
+          "deletions": 2,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/dit/dit_model_policy.h",
+          "additions": 3,
+          "deletions": 2,
+          "module": "xllm/models"
+        }
+      ],
+      "tags": [
+        "bugfix",
+        "tests-models"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/397931f75c3922fe7fb0693b555f86c2b8da2b4a"
+    },
+    {
+      "sha": "41680274ac1e0a8065fa5b73e9348f82cfb91516",
+      "parents": [
+        "2c6c070c5d9dbed114c20105ece67b475f5ccc53"
+      ],
+      "pr": "3052",
+      "date": "2026-12-24T17:27:34+08:00",
+      "dateKey": "2026-12-24",
+      "author": {
+        "name": "9wutong",
+        "email": "112637507+9wutong@users.noreply.github.com"
+      },
+      "title": "perf: extend KV capacity graphs to ordinary Python decode. (#3052)",
+      "type": "performance",
+      "module": "Graph / Runtime",
+      "additions": 115,
+      "deletions": 21,
+      "filesChanged": 17,
+      "files": [
+        {
+          "filename": "docs/src/content/docs/en/features/graph_mode.md",
+          "additions": 21,
+          "deletions": 0,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/zh/features/graph_mode.md",
+          "additions": 14,
+          "deletions": 0,
+          "module": "docs/src"
+        },
+        {
+          "filename": "xllm/core/distributed_runtime/runtime_options_creator.h",
+          "additions": 1,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/distributed_runtime/spawn_worker_protocol.h",
+          "additions": 3,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/distributed_runtime/worker_server.cpp",
+          "additions": 1,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/acl_graph_bucket_policy.cpp",
+          "additions": 5,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/acl_graph_bucket_policy.h",
+          "additions": 2,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/options.h",
+          "additions": 1,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/py_executor_impl.cpp",
+          "additions": 11,
+          "deletions": 3,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/py_executor_impl.h",
+          "additions": 2,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/entrypoints/spawn_worker/spawn_worker_server_process.cpp",
+          "additions": 7,
+          "deletions": 3,
+          "module": "xllm/entrypoints"
+        },
+        {
+          "filename": "xllm/python/attention/backend.py",
+          "additions": 5,
+          "deletions": 0,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/attention/dense_dcp_backend.py",
+          "additions": 5,
+          "deletions": 0,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/attention/npu_paged_attention.py",
+          "additions": 6,
+          "deletions": 0,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/model_executor/executor.py",
+          "additions": 1,
+          "deletions": 1,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/model_executor/runners/decode_acl_graph.py",
+          "additions": 24,
+          "deletions": 5,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/model_executor/runners/kv_capacity.py",
+          "additions": 6,
+          "deletions": 5,
+          "module": "xllm/python"
+        }
+      ],
+      "tags": [
+        "performance",
+        "graph-runtime",
+        "medium-risk",
+        "affects-ascend"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/41680274ac1e0a8065fa5b73e9348f82cfb91516"
+    },
+    {
+      "sha": "2c6c070c5d9dbed114c20105ece67b475f5ccc53",
+      "parents": [
+        "4a01f7d2777ff60fbcc9294ce1aff5edca3f2ab0"
+      ],
+      "pr": "3181",
+      "date": "2026-12-24T17:24:33+08:00",
+      "dateKey": "2026-12-24",
+      "author": {
+        "name": "9wutong",
+        "email": "112637507+9wutong@users.noreply.github.com"
+      },
+      "title": "feat: support Cache-DiT for the FLUX.1 Python pipelines. (#3181)",
+      "type": "performance",
+      "module": "Graph / Runtime",
+      "additions": 373,
+      "deletions": 79,
+      "filesChanged": 16,
+      "files": [
+        {
+          "filename": "docs/src/content/docs/en/cli_reference.md",
+          "additions": 1,
+          "deletions": 1,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/en/cookbook/diffusion_models/flux/flux.md",
+          "additions": 38,
+          "deletions": 2,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/zh/cli_reference.md",
+          "additions": 1,
+          "deletions": 1,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/zh/cookbook/diffusion_models/flux/flux.md",
+          "additions": 33,
+          "deletions": 1,
+          "module": "docs/src"
+        },
+        {
+          "filename": "xllm/core/distributed_runtime/dit_master.cpp",
+          "additions": 6,
+          "deletions": 10,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/distributed_runtime/dit_master.h",
+          "additions": 2,
+          "deletions": 3,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/config/dit_config.cpp",
+          "additions": 5,
+          "deletions": 4,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/request/dit_request_params.cpp",
+          "additions": 45,
+          "deletions": 29,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/models/dit/dit_model_policy.cpp",
+          "additions": 41,
+          "deletions": 3,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/dit/dit_model_policy.h",
+          "additions": 6,
+          "deletions": 1,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/dit/py_dit_model.cpp",
+          "additions": 4,
+          "deletions": 0,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/proto/image_generation.proto",
+          "additions": 4,
+          "deletions": 0,
+          "module": "xllm/proto"
+        },
+        {
+          "filename": "xllm/python/dit/cache_dit/adapters/flux.py",
+          "additions": 70,
+          "deletions": 0,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/dit/cache_dit/runtime.py",
+          "additions": 23,
+          "deletions": 7,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/dit/models/transformers/flux.py",
+          "additions": 44,
+          "deletions": 12,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/dit/pipelines/flux.py",
+          "additions": 50,
+          "deletions": 5,
+          "module": "xllm/python"
+        }
+      ],
+      "tags": [
+        "performance",
+        "graph-runtime",
+        "medium-risk",
+        "affects-ascend"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/2c6c070c5d9dbed114c20105ece67b475f5ccc53"
+    },
+    {
+      "sha": "4a01f7d2777ff60fbcc9294ce1aff5edca3f2ab0",
+      "parents": [
+        "49d9b774eef30d787a8f75b8896c5176bf6f1cc2"
+      ],
+      "pr": "3233",
+      "date": "2026-12-24T15:32:11+08:00",
+      "dateKey": "2026-12-24",
+      "author": {
+        "name": "Xu Zhang",
+        "email": "45782417+XuZhang99@users.noreply.github.com"
+      },
+      "title": "refactor: remove unused DiT preprocessing and tensor helpers. (#3233)",
+      "type": "refactor",
+      "module": "xllm/models",
+      "additions": 39,
+      "deletions": 418,
+      "filesChanged": 5,
+      "files": [
+        {
+          "filename": "xllm/models/dit/processors/minimax_h3_visual_processor.h",
+          "additions": 10,
+          "deletions": 13,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/dit/processors/vae_image_processor.h",
+          "additions": 27,
+          "deletions": 197,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/dit/utils/lanczos_resample.cpp",
+          "additions": 2,
+          "deletions": 154,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/dit/utils/lanczos_resample.h",
+          "additions": 0,
+          "deletions": 8,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/dit/utils/util.h",
+          "additions": 0,
+          "deletions": 46,
+          "module": "xllm/models"
+        }
+      ],
+      "tags": [
+        "refactor",
+        "xllm-models",
+        "medium-risk"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/4a01f7d2777ff60fbcc9294ce1aff5edca3f2ab0"
+    },
+    {
+      "sha": "49d9b774eef30d787a8f75b8896c5176bf6f1cc2",
+      "parents": [
+        "7e8d71d5c3a52c0d9d8c683c06a10d0576cf218b"
+      ],
+      "pr": "3176",
+      "date": "2026-12-24T15:13:20+08:00",
+      "dateKey": "2026-12-24",
+      "author": {
+        "name": "Xu Zhang",
+        "email": "45782417+XuZhang99@users.noreply.github.com"
+      },
+      "title": "refactor: remove the Flux family of LibTorch pipelines. (#3176)",
+      "type": "refactor",
+      "module": "Model Support",
+      "additions": 83,
+      "deletions": 9835,
+      "filesChanged": 31,
+      "files": [
+        {
+          "filename": "docs/src/content/docs/en/cookbook/diffusion_models/flux/flux.md",
+          "additions": 1,
+          "deletions": 1,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/en/cookbook/diffusion_models/flux/flux2.md",
+          "additions": 5,
+          "deletions": 617,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/en/dev_guide/dit_architecture.md",
+          "additions": 2,
+          "deletions": 2,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/zh/cookbook/diffusion_models/flux/flux.md",
+          "additions": 1,
+          "deletions": 1,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/zh/cookbook/diffusion_models/flux/flux2.md",
+          "additions": 4,
+          "deletions": 615,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/zh/dev_guide/dit_architecture.md",
+          "additions": 2,
+          "deletions": 2,
+          "module": "docs/src"
+        },
+        {
+          "filename": "tests/core/kernels/dcu/norm_test.cpp",
+          "additions": 2,
+          "deletions": 2,
+          "module": "tests/core"
+        },
+        {
+          "filename": "xllm/core/common/global_flags.h",
+          "additions": 0,
+          "deletions": 3,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/config/dit_config.cpp",
+          "additions": 0,
+          "deletions": 9,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/config/dit_config.h",
+          "additions": 1,
+          "deletions": 4,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/model/model_args.h",
+          "additions": 0,
+          "deletions": 146,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kernels/cuda/norm.cu",
+          "additions": 3,
+          "deletions": 3,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/models/dit/autoencoders/autoencoder_kl.h",
+          "additions": 0,
+          "deletions": 1131,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/dit/autoencoders/autoencoder_kl_flux2.h",
+          "additions": 0,
+          "deletions": 213,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/dit/encoders/clip_text_model.h",
+          "additions": 0,
+          "deletions": 553,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/dit/encoders/t5_encoder.h",
+          "additions": 0,
+          "deletions": 723,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/dit/pipelines/pipeline_flux.h",
+          "additions": 0,
+          "deletions": 333,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/dit/pipelines/pipeline_flux2.h",
+          "additions": 0,
+          "deletions": 375,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/dit/pipelines/pipeline_flux2_base.h",
+          "additions": 0,
+          "deletions": 467,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/dit/pipelines/pipeline_flux_base.h",
+          "additions": 0,
+          "deletions": 302,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/dit/pipelines/pipeline_flux_control.h",
+          "additions": 0,
+          "deletions": 353,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/dit/pipelines/pipeline_flux_fill.h",
+          "additions": 0,
+          "deletions": 427,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/dit/processors/flux2_image_processor.h",
+          "additions": 0,
+          "deletions": 147,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/dit/processors/vae_image_processor.h",
+          "additions": 1,
+          "deletions": 13,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/dit/schedulers/flowmatch_euler_discrete_scheduler.h",
+          "additions": 0,
+          "deletions": 389,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/dit/transformers/transformer_flux.h",
+          "additions": 0,
+          "deletions": 1387,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/dit/transformers/transformer_flux2.h",
+          "additions": 0,
+          "deletions": 1369,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/dit/utils/diagonal_gaussian_distribution.h",
+          "additions": 0,
+          "deletions": 106,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/dit/utils/timestep_embedding.h",
+          "additions": 0,
+          "deletions": 81,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/models.h",
+          "additions": 53,
+          "deletions": 61,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/npu_model_metadata.h",
+          "additions": 8,
+          "deletions": 0,
+          "module": "xllm/models"
+        }
+      ],
+      "tags": [
+        "refactor",
+        "model-support",
+        "high-risk"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/49d9b774eef30d787a8f75b8896c5176bf6f1cc2"
+    },
+    {
+      "sha": "7e8d71d5c3a52c0d9d8c683c06a10d0576cf218b",
+      "parents": [
+        "f6f44a320860721ed262d8eb6f72c10d6960e10e"
+      ],
+      "pr": "3221",
+      "date": "2026-12-24T14:32:38+08:00",
+      "dateKey": "2026-12-24",
+      "author": {
+        "name": "9wutong",
+        "email": "112637507+9wutong@users.noreply.github.com"
+      },
+      "title": "feat: serve FLUX.2-dev with tensor-parallel Python DiT. (#3221)",
+      "type": "feature",
+      "module": "docs/src",
+      "additions": 601,
+      "deletions": 3,
+      "filesChanged": 7,
+      "files": [
+        {
+          "filename": "docs/src/content/docs/en/cookbook/diffusion_models/flux/flux2.md",
+          "additions": 93,
+          "deletions": 1,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/zh/cookbook/diffusion_models/flux/flux2.md",
+          "additions": 82,
+          "deletions": 2,
+          "module": "docs/src"
+        },
+        {
+          "filename": "xllm/models/dit/dit_model_policy.cpp",
+          "additions": 67,
+          "deletions": 0,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/dit/pipelines/pipeline_flux2.h",
+          "additions": 3,
+          "deletions": 0,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/python/dit/models/transformers/flux2.py",
+          "additions": 208,
+          "deletions": 0,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/dit/pipelines/flux2.py",
+          "additions": 147,
+          "deletions": 0,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/dit/registry.py",
+          "additions": 1,
+          "deletions": 0,
+          "module": "xllm/python"
+        }
+      ],
+      "tags": [
+        "feature",
+        "docs-src",
+        "medium-risk"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/7e8d71d5c3a52c0d9d8c683c06a10d0576cf218b"
+    },
+    {
+      "sha": "f6f44a320860721ed262d8eb6f72c10d6960e10e",
+      "parents": [
+        "7f429dfa0b5d10d8110749a48013a1eb4584a003"
+      ],
+      "pr": "3230",
+      "date": "2026-12-24T12:43:37+08:00",
+      "dateKey": "2026-12-24",
+      "author": {
+        "name": "Tongxuan Liu",
+        "email": "tongxuan.ltx@mail.ustc.edu.cn"
+      },
+      "title": "refactor: remove request state from cache resource allocators. (#3230)",
+      "type": "performance",
+      "module": "Inference Engine",
+      "additions": 201,
+      "deletions": 219,
+      "filesChanged": 29,
+      "files": [
+        {
+          "filename": "tests/core/framework/block/composite_block_manager_test.cpp",
+          "additions": 40,
+          "deletions": 5,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/kv_cache/block/shared_slab_allocator_test.cpp",
+          "additions": 13,
+          "deletions": 11,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/kv_cache/block/static_kv_block_pool_test.cpp",
+          "additions": 34,
+          "deletions": 48,
+          "module": "tests/core"
+        },
+        {
+          "filename": "xllm/core/framework/block/CMakeLists.txt",
+          "additions": 0,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/block/vmm_kv_block_manager.cpp",
+          "additions": 1,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/block/vmm_kv_block_manager.h",
+          "additions": 1,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/request/sequence_kv_state.cpp",
+          "additions": 1,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/request/sequence_kv_state.h",
+          "additions": 8,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/block/block.h",
+          "additions": 12,
+          "deletions": 8,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/block/block_manager.cpp",
+          "additions": 3,
+          "deletions": 5,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/block/block_manager.h",
+          "additions": 8,
+          "deletions": 22,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/block/block_manager_impl.cpp",
+          "additions": 5,
+          "deletions": 5,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/block/block_manager_impl.h",
+          "additions": 2,
+          "deletions": 2,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/block/cache_partition_binding.h",
+          "additions": 1,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/block/composite_block_manager.cpp",
+          "additions": 18,
+          "deletions": 10,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/block/concurrent_block_manager_impl.cpp",
+          "additions": 6,
+          "deletions": 7,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/block/concurrent_block_manager_impl.h",
+          "additions": 3,
+          "deletions": 5,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/block/linear_state_block_manager.cpp",
+          "additions": 2,
+          "deletions": 2,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/block/linear_state_block_manager.h",
+          "additions": 1,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/block/shared_slab_allocator.cpp",
+          "additions": 19,
+          "deletions": 34,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/block/shared_slab_allocator.h",
+          "additions": 5,
+          "deletions": 21,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/block/sliding_window_block_manager.cpp",
+          "additions": 1,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/block/static_kv_block_pool.cpp",
+          "additions": 5,
+          "deletions": 10,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/block/static_kv_block_pool.h",
+          "additions": 2,
+          "deletions": 6,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/connector/host_store_prefetch.cpp",
+          "additions": 1,
+          "deletions": 2,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/layout/cache_capacity_snapshot.h",
+          "additions": 1,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/layout/cache_growth_requirements.h",
+          "additions": 1,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/layout/cache_partition.h",
+          "additions": 7,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/layout/sequence_cache_view.h",
+          "additions": 0,
+          "deletions": 9,
+          "module": "xllm/core"
+        }
+      ],
+      "tags": [
+        "performance",
+        "inference-engine",
+        "high-risk"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/f6f44a320860721ed262d8eb6f72c10d6960e10e"
+    },
+    {
+      "sha": "7f429dfa0b5d10d8110749a48013a1eb4584a003",
+      "parents": [
+        "79503e5be7caeed702716f1d98d03a0482fdcb35"
+      ],
+      "pr": "3220",
+      "date": "2026-12-24T11:38:55+08:00",
+      "dateKey": "2026-12-24",
+      "author": {
+        "name": "9wutong",
+        "email": "112637507+9wutong@users.noreply.github.com"
+      },
+      "title": "feat: support FLUX.1 Control in the Python DiT backend. (#3220)",
+      "type": "feature",
+      "module": "docs/src",
+      "additions": 146,
+      "deletions": 3,
+      "filesChanged": 8,
+      "files": [
+        {
+          "filename": "docs/src/content/docs/en/cookbook/diffusion_models/flux/flux.md",
+          "additions": 45,
+          "deletions": 0,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/en/supported_models.md",
+          "additions": 1,
+          "deletions": 1,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/zh/cookbook/diffusion_models/flux/flux.md",
+          "additions": 40,
+          "deletions": 0,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/zh/supported_models.md",
+          "additions": 1,
+          "deletions": 1,
+          "module": "docs/src"
+        },
+        {
+          "filename": "xllm/models/dit/dit_model_policy.cpp",
+          "additions": 11,
+          "deletions": 0,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/dit/pipelines/pipeline_flux_control.h",
+          "additions": 3,
+          "deletions": 0,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/python/dit/pipelines/flux.py",
+          "additions": 44,
+          "deletions": 1,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/dit/registry.py",
+          "additions": 1,
+          "deletions": 0,
+          "module": "xllm/python"
+        }
+      ],
+      "tags": [
+        "feature",
+        "docs-src",
+        "medium-risk"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/7f429dfa0b5d10d8110749a48013a1eb4584a003"
+    },
     {
       "sha": "79503e5be7caeed702716f1d98d03a0482fdcb35",
       "parents": [
