@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T22:18:14.256Z",
+  "generatedAt": "2026-12-25T22:16:13.456Z",
   "repo": {
     "id": "xllm",
     "name": "xllm",
@@ -8,13 +8,13 @@
     "ref": "main"
   },
   "summary": {
-    "commits": 2714,
+    "commits": 2716,
     "contributors": 137,
-    "additions": 1797098,
-    "deletions": 790256,
-    "filesChanged": 47009,
+    "additions": 1797558,
+    "deletions": 790590,
+    "filesChanged": 47019,
     "firstDate": "2025-08-23",
-    "latestDate": "2026-12-24",
+    "latestDate": "2026-12-25",
     "topAuthors": [
       {
         "name": "Tongxuan Liu",
@@ -25,10 +25,10 @@
       },
       {
         "name": "Xu Zhang",
-        "commits": 324,
-        "additions": 398047,
-        "deletions": 255362,
-        "files": 6976
+        "commits": 325,
+        "additions": 398492,
+        "deletions": 255695,
+        "files": 6984
       },
       {
         "name": "xllm-org",
@@ -136,7 +136,7 @@
       },
       {
         "key": "tests/core",
-        "count": 64
+        "count": 65
       },
       {
         "key": "MoE",
@@ -158,11 +158,11 @@
       },
       {
         "key": "bugfix",
-        "count": 693
+        "count": 694
       },
       {
         "key": "refactor",
-        "count": 597
+        "count": 598
       },
       {
         "key": "performance",
@@ -578,7 +578,8 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
   ],
   "dailySummaries": {
     "2026-06-24": {
@@ -1487,6 +1488,119 @@
     }
   },
   "commits": [
+    {
+      "sha": "f0f465942ae66051465519d3c3f01034af852c1d",
+      "parents": [
+        "001956d8310c1fda4ae1b8cf6b9359a93fe4b396"
+      ],
+      "pr": "3248",
+      "date": "2026-12-25T21:48:46+08:00",
+      "dateKey": "2026-12-25",
+      "author": {
+        "name": "AII",
+        "email": "aii1275438796@gmail.com"
+      },
+      "title": "bugfix: reject negative video counts before unsigned conversion. (#3248)",
+      "type": "bugfix",
+      "module": "tests/core",
+      "additions": 15,
+      "deletions": 1,
+      "filesChanged": 2,
+      "files": [
+        {
+          "filename": "tests/core/framework/request/dit_request_params_test.cpp",
+          "additions": 13,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "xllm/core/framework/request/dit_request_params.cpp",
+          "additions": 2,
+          "deletions": 1,
+          "module": "xllm/core"
+        }
+      ],
+      "tags": [
+        "bugfix",
+        "tests-core"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/f0f465942ae66051465519d3c3f01034af852c1d"
+    },
+    {
+      "sha": "001956d8310c1fda4ae1b8cf6b9359a93fe4b396",
+      "parents": [
+        "a21952b16f83344720f28a563e74b78aa3f4dd08"
+      ],
+      "pr": "3245",
+      "date": "2026-12-25T19:02:19+08:00",
+      "dateKey": "2026-12-25",
+      "author": {
+        "name": "Xu Zhang",
+        "email": "45782417+XuZhang99@users.noreply.github.com"
+      },
+      "title": "refactor: move video request adaptation to the API service. (#3245)",
+      "type": "refactor",
+      "module": "docs/src",
+      "additions": 445,
+      "deletions": 333,
+      "filesChanged": 8,
+      "files": [
+        {
+          "filename": "docs/src/content/docs/en/dev_guide/dit_architecture.md",
+          "additions": 9,
+          "deletions": 1,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/zh/dev_guide/dit_architecture.md",
+          "additions": 8,
+          "deletions": 1,
+          "module": "docs/src"
+        },
+        {
+          "filename": "xllm/api_service/CMakeLists.txt",
+          "additions": 2,
+          "deletions": 0,
+          "module": "xllm/api_service"
+        },
+        {
+          "filename": "xllm/api_service/video_jobs_service.cpp",
+          "additions": 45,
+          "deletions": 67,
+          "module": "xllm/api_service"
+        },
+        {
+          "filename": "xllm/api_service/video_request_adapter.cpp",
+          "additions": 302,
+          "deletions": 0,
+          "module": "xllm/api_service"
+        },
+        {
+          "filename": "xllm/api_service/video_request_adapter.h",
+          "additions": 79,
+          "deletions": 0,
+          "module": "xllm/api_service"
+        },
+        {
+          "filename": "xllm/models/CMakeLists.txt",
+          "additions": 0,
+          "deletions": 1,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/dit/video_request_processor.h",
+          "additions": 0,
+          "deletions": 263,
+          "module": "xllm/models"
+        }
+      ],
+      "tags": [
+        "refactor",
+        "docs-src",
+        "medium-risk"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/001956d8310c1fda4ae1b8cf6b9359a93fe4b396"
+    },
     {
       "sha": "a21952b16f83344720f28a563e74b78aa3f4dd08",
       "parents": [
