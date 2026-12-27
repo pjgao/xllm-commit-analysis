@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T21:11:07.043Z",
+  "generatedAt": "2026-12-27T21:39:36.103Z",
   "repo": {
     "id": "xllm",
     "name": "xllm",
@@ -8,27 +8,27 @@
     "ref": "main"
   },
   "summary": {
-    "commits": 2722,
+    "commits": 2727,
     "contributors": 137,
-    "additions": 1803165,
-    "deletions": 798979,
-    "filesChanged": 47177,
+    "additions": 1805700,
+    "deletions": 799870,
+    "filesChanged": 47251,
     "firstDate": "2025-08-23",
-    "latestDate": "2026-12-26",
+    "latestDate": "2026-12-27",
     "topAuthors": [
       {
         "name": "Tongxuan Liu",
-        "commits": 518,
-        "additions": 234529,
-        "deletions": 145525,
-        "files": 8477
+        "commits": 522,
+        "additions": 236971,
+        "deletions": 146347,
+        "files": 8538
       },
       {
         "name": "Xu Zhang",
-        "commits": 326,
-        "additions": 398503,
-        "deletions": 255715,
-        "files": 6990
+        "commits": 327,
+        "additions": 398596,
+        "deletions": 255784,
+        "files": 7003
       },
       {
         "name": "xllm-org",
@@ -104,11 +104,11 @@
     "topModules": [
       {
         "key": "Graph / Runtime",
-        "count": 926
+        "count": 928
       },
       {
         "key": "Inference Engine",
-        "count": 311
+        "count": 312
       },
       {
         "key": "Spec Decode",
@@ -120,7 +120,7 @@
       },
       {
         "key": "Model Support",
-        "count": 222
+        "count": 224
       },
       {
         "key": "xllm/core",
@@ -154,11 +154,11 @@
     "typeBreakdown": [
       {
         "key": "feature",
-        "count": 736
+        "count": 738
       },
       {
         "key": "bugfix",
-        "count": 694
+        "count": 695
       },
       {
         "key": "refactor",
@@ -166,7 +166,7 @@
       },
       {
         "key": "performance",
-        "count": 506
+        "count": 507
       },
       {
         "key": "test",
@@ -178,7 +178,7 @@
       },
       {
         "key": "chore",
-        "count": 51
+        "count": 52
       },
       {
         "key": "docs",
@@ -580,7 +580,8 @@
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-27"
   ],
   "dailySummaries": {
     "2026-06-24": {
@@ -1489,6 +1490,586 @@
     }
   },
   "commits": [
+    {
+      "sha": "9f59111a7878f04584de84497c10f01e8dd83f0d",
+      "parents": [
+        "34ae67b42d12d60c6368103ab4c59db47f863d79"
+      ],
+      "pr": "3262",
+      "date": "2026-12-27T21:14:05+08:00",
+      "dateKey": "2026-12-27",
+      "author": {
+        "name": "Tongxuan Liu",
+        "email": "tongxuan.ltx@mail.ustc.edu.cn"
+      },
+      "title": "feat: restore DeepSeek V4.1 prefixes from source checkpoints. (#3262)",
+      "type": "bugfix",
+      "module": "Model Support",
+      "additions": 217,
+      "deletions": 14,
+      "filesChanged": 5,
+      "files": [
+        {
+          "filename": "tests/core/distributed_runtime/kv_capacity_planner_test.cpp",
+          "additions": 8,
+          "deletions": 6,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/distributed_runtime/vmm_cache_execution_test.cpp",
+          "additions": 133,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/python/test_deepseek_v41_model.py",
+          "additions": 60,
+          "deletions": 0,
+          "module": "tests/python"
+        },
+        {
+          "filename": "xllm/core/distributed_runtime/kv_capacity_planner.cpp",
+          "additions": 6,
+          "deletions": 4,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/block/composite_block_manager.cpp",
+          "additions": 10,
+          "deletions": 4,
+          "module": "xllm/core"
+        }
+      ],
+      "tags": [
+        "bugfix",
+        "model-support"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/9f59111a7878f04584de84497c10f01e8dd83f0d"
+    },
+    {
+      "sha": "34ae67b42d12d60c6368103ab4c59db47f863d79",
+      "parents": [
+        "5184c0f9ee04578a760c7e30687135b5f0b2d275"
+      ],
+      "pr": "3261",
+      "date": "2026-12-27T20:24:16+08:00",
+      "dateKey": "2026-12-27",
+      "author": {
+        "name": "Tongxuan Liu",
+        "email": "tongxuan.ltx@mail.ustc.edu.cn"
+      },
+      "title": "refactor: restore prefixes by cache partition dependencies. (#3261)",
+      "type": "performance",
+      "module": "Inference Engine",
+      "additions": 629,
+      "deletions": 567,
+      "filesChanged": 14,
+      "files": [
+        {
+          "filename": "tests/core/framework/block/cache_tier_manager_test.cpp",
+          "additions": 18,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/framework/block/composite_block_manager_test.cpp",
+          "additions": 201,
+          "deletions": 13,
+          "module": "tests/core"
+        },
+        {
+          "filename": "xllm/core/framework/request/CMakeLists.txt",
+          "additions": 0,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/request/sequence_kv_state.cpp",
+          "additions": 4,
+          "deletions": 25,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/request/sequence_kv_state.h",
+          "additions": 5,
+          "deletions": 9,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/block/CMakeLists.txt",
+          "additions": 2,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/block/composite_block_manager.cpp",
+          "additions": 166,
+          "deletions": 382,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/block/composite_block_manager.h",
+          "additions": 8,
+          "deletions": 24,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/block/prefix_cache_dependencies.cpp",
+          "additions": 87,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/block/prefix_cache_dependencies.h",
+          "additions": 95,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/connector/host_kv_connector.cpp",
+          "additions": 33,
+          "deletions": 88,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/connector/host_store_prefetch.cpp",
+          "additions": 6,
+          "deletions": 9,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/connector/prefill_restore_batch.cpp",
+          "additions": 3,
+          "deletions": 7,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/manager/kv_cache_manager.cpp",
+          "additions": 1,
+          "deletions": 9,
+          "module": "xllm/core"
+        }
+      ],
+      "tags": [
+        "performance",
+        "inference-engine",
+        "medium-risk"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/34ae67b42d12d60c6368103ab4c59db47f863d79"
+    },
+    {
+      "sha": "5184c0f9ee04578a760c7e30687135b5f0b2d275",
+      "parents": [
+        "12ed4cd935b5d429946e1b7df6450642ce4033ae"
+      ],
+      "pr": "3259",
+      "date": "2026-12-27T11:39:37+08:00",
+      "dateKey": "2026-12-27",
+      "author": {
+        "name": "Tongxuan Liu",
+        "email": "tongxuan.ltx@mail.ustc.edu.cn"
+      },
+      "title": "feat: virtualize DeepSeek V4.1 source layer history. (#3259)",
+      "type": "feature",
+      "module": "Model Support",
+      "additions": 402,
+      "deletions": 51,
+      "filesChanged": 9,
+      "files": [
+        {
+          "filename": "tests/core/distributed_runtime/CMakeLists.txt",
+          "additions": 1,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/distributed_runtime/kv_capacity_planner_test.cpp",
+          "additions": 59,
+          "deletions": 1,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/distributed_runtime/vmm_cache_execution_test.cpp",
+          "additions": 144,
+          "deletions": 34,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/kv_cache/deepseek_v41_flash_args.h",
+          "additions": 46,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/kv_cache/storage/CMakeLists.txt",
+          "additions": 2,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/kv_cache/storage/vmm_kv_registry_test.cpp",
+          "additions": 119,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "xllm/core/distributed_runtime/kv_capacity_planner.cpp",
+          "additions": 21,
+          "deletions": 7,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/layout/vmm_kv_layout.cpp",
+          "additions": 5,
+          "deletions": 4,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/storage/vmm_kv_tensor_allocator.cpp",
+          "additions": 5,
+          "deletions": 5,
+          "module": "xllm/core"
+        }
+      ],
+      "tags": [
+        "feature",
+        "model-support",
+        "medium-risk"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/5184c0f9ee04578a760c7e30687135b5f0b2d275"
+    },
+    {
+      "sha": "12ed4cd935b5d429946e1b7df6450642ce4033ae",
+      "parents": [
+        "078c5dd7fcdb901793938a98bba7d29f1e201c93"
+      ],
+      "pr": "3258",
+      "date": "2026-12-27T10:22:09+08:00",
+      "dateKey": "2026-12-27",
+      "author": {
+        "name": "Tongxuan Liu",
+        "email": "tongxuan.ltx@mail.ustc.edu.cn"
+      },
+      "title": "feat: virtualize DeepSeek V4 compressed history partitions. (#3258)",
+      "type": "feature",
+      "module": "Graph / Runtime",
+      "additions": 1194,
+      "deletions": 190,
+      "filesChanged": 33,
+      "files": [
+        {
+          "filename": "tests/core/distributed_runtime/CMakeLists.txt",
+          "additions": 4,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/distributed_runtime/kv_capacity_planner_test.cpp",
+          "additions": 71,
+          "deletions": 2,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/distributed_runtime/vmm_cache_execution_test.cpp",
+          "additions": 252,
+          "deletions": 13,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/kv_cache/layout/vmm_kv_layout_test.cpp",
+          "additions": 23,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/kv_cache/storage/CMakeLists.txt",
+          "additions": 1,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/kv_cache/storage/vmm_kv_registry_test.cpp",
+          "additions": 111,
+          "deletions": 22,
+          "module": "tests/core"
+        },
+        {
+          "filename": "xllm/core/distributed_runtime/kv_capacity_planner.cpp",
+          "additions": 44,
+          "deletions": 12,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/batch/batch_state.cpp",
+          "additions": 15,
+          "deletions": 30,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/request/sequence_kv_state.cpp",
+          "additions": 16,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/request/sequence_kv_state.h",
+          "additions": 3,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/block/CMakeLists.txt",
+          "additions": 3,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/block/block_manager.h",
+          "additions": 2,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/block/cache_growth_reservation.h",
+          "additions": 3,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/block/composite_block_manager.cpp",
+          "additions": 47,
+          "deletions": 2,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/block/composite_block_manager.h",
+          "additions": 1,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/block/vmm_history_block_manager.cpp",
+          "additions": 154,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/block/vmm_history_block_manager.h",
+          "additions": 86,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/layout/cache_capacity_snapshot.h",
+          "additions": 12,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/layout/vmm_kv_layout.cpp",
+          "additions": 94,
+          "deletions": 13,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/layout/vmm_kv_layout.h",
+          "additions": 24,
+          "deletions": 3,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/manager/CMakeLists.txt",
+          "additions": 1,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/manager/kv_cache_manager.cpp",
+          "additions": 23,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/manager/kv_cache_manager_factory.cpp",
+          "additions": 34,
+          "deletions": 25,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/manager/kv_cache_manager_factory.h",
+          "additions": 3,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/manager/kv_cache_manager_options.h",
+          "additions": 2,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/storage/deepseek_v4_kv_cache_impl.cpp",
+          "additions": 8,
+          "deletions": 4,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/storage/kv_cache.cpp",
+          "additions": 9,
+          "deletions": 7,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/storage/vmm_kv_page_allocator.h",
+          "additions": 15,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/storage/vmm_kv_page_allocator_impl.cpp",
+          "additions": 37,
+          "deletions": 14,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/storage/vmm_kv_page_allocator_impl.h",
+          "additions": 11,
+          "deletions": 2,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/storage/vmm_kv_tensor_allocator.cpp",
+          "additions": 76,
+          "deletions": 35,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/storage/vmm_kv_tensor_allocator.h",
+          "additions": 8,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/worker_impl.cpp",
+          "additions": 1,
+          "deletions": 4,
+          "module": "xllm/core"
+        }
+      ],
+      "tags": [
+        "feature",
+        "graph-runtime",
+        "high-risk",
+        "affects-ascend"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/12ed4cd935b5d429946e1b7df6450642ce4033ae"
+    },
+    {
+      "sha": "078c5dd7fcdb901793938a98bba7d29f1e201c93",
+      "parents": [
+        "486bb9ade851e47de42bdb6b7ca87c5c80250f42"
+      ],
+      "pr": "3253",
+      "date": "2026-12-27T10:07:59+08:00",
+      "dateKey": "2026-12-27",
+      "author": {
+        "name": "Xu Zhang",
+        "email": "45782417+XuZhang99@users.noreply.github.com"
+      },
+      "title": "build: install CATLASS v2.3.0 in Ascend development images. (#3253)",
+      "type": "chore",
+      "module": "Graph / Runtime",
+      "additions": 93,
+      "deletions": 69,
+      "filesChanged": 13,
+      "files": [
+        {
+          "filename": ".gitmodules",
+          "additions": 0,
+          "deletions": 4,
+          "module": ".gitmodules"
+        },
+        {
+          "filename": "MANIFEST.in",
+          "additions": 0,
+          "deletions": 2,
+          "module": "MANIFEST.in"
+        },
+        {
+          "filename": "docker/Dockerfile.a2",
+          "additions": 2,
+          "deletions": 0,
+          "module": "docker/Dockerfile.a2"
+        },
+        {
+          "filename": "docker/Dockerfile.a3",
+          "additions": 2,
+          "deletions": 0,
+          "module": "docker/Dockerfile.a3"
+        },
+        {
+          "filename": "docker/ascend/install_development.sh",
+          "additions": 9,
+          "deletions": 0,
+          "module": "docker/ascend"
+        },
+        {
+          "filename": "scripts/build_support/utils.py",
+          "additions": 0,
+          "deletions": 3,
+          "module": "scripts/build_support"
+        },
+        {
+          "filename": "tests/python/test_quant_matmul_out_npu.py",
+          "additions": 15,
+          "deletions": 3,
+          "module": "tests/python"
+        },
+        {
+          "filename": "xllm-kernel/MANIFEST.in",
+          "additions": 0,
+          "deletions": 2,
+          "module": "xllm-kernel/MANIFEST.in"
+        },
+        {
+          "filename": "xllm-kernel/csrc/ascendc/CMakeLists.txt",
+          "additions": 17,
+          "deletions": 13,
+          "module": "xllm-kernel/csrc"
+        },
+        {
+          "filename": "xllm-kernel/csrc/ascendc/dispatch_ffn_combine/op_kernel/dispatch_ffn_combine.h",
+          "additions": 3,
+          "deletions": 6,
+          "module": "xllm-kernel/csrc"
+        },
+        {
+          "filename": "xllm-kernel/csrc/ascendc/dispatch_ffn_combine/op_kernel/utils/hccl_shmem.hpp",
+          "additions": 41,
+          "deletions": 35,
+          "module": "xllm-kernel/csrc"
+        },
+        {
+          "filename": "xllm-kernel/csrc/ascendc/quant_matmul_nz_decode/op_kernel/quant_matmul_nz_workspace.hpp",
+          "additions": 4,
+          "deletions": 0,
+          "module": "xllm-kernel/csrc"
+        },
+        {
+          "filename": "xllm-kernel/third_party/catlass",
+          "additions": 0,
+          "deletions": 1,
+          "module": "xllm-kernel/third_party"
+        }
+      ],
+      "tags": [
+        "chore",
+        "graph-runtime",
+        "medium-risk",
+        "affects-ascend"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/078c5dd7fcdb901793938a98bba7d29f1e201c93"
+    },
     {
       "sha": "486bb9ade851e47de42bdb6b7ca87c5c80250f42",
       "parents": [
