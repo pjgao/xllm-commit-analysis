@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T01:20:49.151Z",
+  "generatedAt": "2026-12-29T22:55:22.113Z",
   "repo": {
     "id": "xllm",
     "name": "xllm",
@@ -8,27 +8,27 @@
     "ref": "main"
   },
   "summary": {
-    "commits": 2736,
+    "commits": 2743,
     "contributors": 137,
-    "additions": 1820256,
-    "deletions": 811406,
-    "filesChanged": 47811,
+    "additions": 1822422,
+    "deletions": 813486,
+    "filesChanged": 47915,
     "firstDate": "2025-08-23",
-    "latestDate": "2026-12-28",
+    "latestDate": "2026-12-29",
     "topAuthors": [
       {
         "name": "Tongxuan Liu",
-        "commits": 523,
-        "additions": 237370,
-        "deletions": 146647,
-        "files": 8550
+        "commits": 525,
+        "additions": 238149,
+        "deletions": 147061,
+        "files": 8570
       },
       {
         "name": "Xu Zhang",
-        "commits": 332,
-        "additions": 412236,
-        "deletions": 266930,
-        "files": 7533
+        "commits": 336,
+        "additions": 413612,
+        "deletions": 268592,
+        "files": 7616
       },
       {
         "name": "xllm-org",
@@ -104,11 +104,11 @@
     "topModules": [
       {
         "key": "Graph / Runtime",
-        "count": 932
+        "count": 936
       },
       {
         "key": "Inference Engine",
-        "count": 313
+        "count": 315
       },
       {
         "key": "Spec Decode",
@@ -144,7 +144,7 @@
       },
       {
         "key": "Testing",
-        "count": 48
+        "count": 49
       },
       {
         "key": "xllm/api_service",
@@ -154,7 +154,7 @@
     "typeBreakdown": [
       {
         "key": "feature",
-        "count": 741
+        "count": 742
       },
       {
         "key": "bugfix",
@@ -162,15 +162,15 @@
       },
       {
         "key": "refactor",
-        "count": 603
+        "count": 606
       },
       {
         "key": "performance",
-        "count": 509
+        "count": 511
       },
       {
         "key": "test",
-        "count": 56
+        "count": 57
       },
       {
         "key": "other",
@@ -582,7 +582,8 @@
     "2026-12-25",
     "2026-12-26",
     "2026-12-27",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
   ],
   "dailySummaries": {
     "2026-06-24": {
@@ -1491,6 +1492,822 @@
     }
   },
   "commits": [
+    {
+      "sha": "04c69b073a55be1086e8a439ec6296c52a385e82",
+      "parents": [
+        "53c2495bca6bde2f6aad30722d95e5069e3d3202"
+      ],
+      "pr": "3288",
+      "date": "2026-12-29T22:53:35+08:00",
+      "dateKey": "2026-12-29",
+      "author": {
+        "name": "Xu Zhang",
+        "email": "45782417+XuZhang99@users.noreply.github.com"
+      },
+      "title": "build: move format checks to ubuntu-latest and remove hardware CI workflows. (#3288)",
+      "type": "test",
+      "module": "Testing",
+      "additions": 5,
+      "deletions": 652,
+      "filesChanged": 8,
+      "files": [
+        {
+          "filename": ".github/workflows/build_arm_64_npu.yaml",
+          "additions": 0,
+          "deletions": 144,
+          "module": ".github/workflows"
+        },
+        {
+          "filename": ".github/workflows/build_x86_64_cuda.yaml",
+          "additions": 0,
+          "deletions": 130,
+          "module": ".github/workflows"
+        },
+        {
+          "filename": ".github/workflows/build_x86_64_mlu.yaml",
+          "additions": 0,
+          "deletions": 128,
+          "module": ".github/workflows"
+        },
+        {
+          "filename": ".github/workflows/build_x86_64_npu.yaml",
+          "additions": 0,
+          "deletions": 133,
+          "module": ".github/workflows"
+        },
+        {
+          "filename": ".github/workflows/check_format.yml",
+          "additions": 5,
+          "deletions": 8,
+          "module": ".github/workflows"
+        },
+        {
+          "filename": "cibuild/build_cuda.sh",
+          "additions": 0,
+          "deletions": 31,
+          "module": "cibuild/build_cuda.sh"
+        },
+        {
+          "filename": "cibuild/build_mlu.sh",
+          "additions": 0,
+          "deletions": 40,
+          "module": "cibuild/build_mlu.sh"
+        },
+        {
+          "filename": "cibuild/build_npu.sh",
+          "additions": 0,
+          "deletions": 38,
+          "module": "cibuild/build_npu.sh"
+        }
+      ],
+      "tags": [
+        "test",
+        "testing",
+        "medium-risk"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/04c69b073a55be1086e8a439ec6296c52a385e82"
+    },
+    {
+      "sha": "53c2495bca6bde2f6aad30722d95e5069e3d3202",
+      "parents": [
+        "b87e2f4dfbb906396926112525d08db8914a5db8"
+      ],
+      "pr": "3287",
+      "date": "2026-12-29T19:41:32+08:00",
+      "dateKey": "2026-12-29",
+      "author": {
+        "name": "Tongxuan Liu",
+        "email": "tongxuan.ltx@mail.ustc.edu.cn"
+      },
+      "title": "refactor: retain host read reservations in hierarchy coordination. (#3287)",
+      "type": "refactor",
+      "module": "Inference Engine",
+      "additions": 227,
+      "deletions": 97,
+      "filesChanged": 8,
+      "files": [
+        {
+          "filename": "docs/src/content/docs/en/features/global_kvcache.md",
+          "additions": 4,
+          "deletions": 2,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/zh/features/global_kvcache.md",
+          "additions": 4,
+          "deletions": 2,
+          "module": "docs/src"
+        },
+        {
+          "filename": "tests/core/framework/block/cache_tier_manager_test.cpp",
+          "additions": 120,
+          "deletions": 2,
+          "module": "tests/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/connector/CMakeLists.txt",
+          "additions": 2,
+          "deletions": 6,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/connector/global_kv_connector.cpp",
+          "additions": 26,
+          "deletions": 42,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/connector/global_kv_connector.h",
+          "additions": 24,
+          "deletions": 15,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/connector/hierarchy_cache_connector.cpp",
+          "additions": 45,
+          "deletions": 27,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/connector/hierarchy_cache_connector.h",
+          "additions": 2,
+          "deletions": 1,
+          "module": "xllm/core"
+        }
+      ],
+      "tags": [
+        "refactor",
+        "inference-engine",
+        "medium-risk"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/53c2495bca6bde2f6aad30722d95e5069e3d3202"
+    },
+    {
+      "sha": "b87e2f4dfbb906396926112525d08db8914a5db8",
+      "parents": [
+        "0d7c2c23d44a0abc602acc4940bcdf840a8ffe58"
+      ],
+      "pr": "3284",
+      "date": "2026-12-29T18:40:29+08:00",
+      "dateKey": "2026-12-29",
+      "author": {
+        "name": "Xu Zhang",
+        "email": "45782417+XuZhang99@users.noreply.github.com"
+      },
+      "title": "refactor: run both decoder loading modes through the vlm runtime. (#3284)",
+      "type": "refactor",
+      "module": "Graph / Runtime",
+      "additions": 458,
+      "deletions": 290,
+      "filesChanged": 19,
+      "files": [
+        {
+          "filename": "tests/core/framework/causal_lm_test.cpp",
+          "additions": 14,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/framework/request/vlm_request_factory_test.cpp",
+          "additions": 91,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "xllm/api_service/generation_master.h",
+          "additions": 1,
+          "deletions": 1,
+          "module": "xllm/api_service"
+        },
+        {
+          "filename": "xllm/api_service/service_impl_factory.cpp",
+          "additions": 21,
+          "deletions": 56,
+          "module": "xllm/api_service"
+        },
+        {
+          "filename": "xllm/core/distributed_runtime/master_factory.cpp",
+          "additions": 1,
+          "deletions": 5,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/distributed_runtime/vlm_engine.cpp",
+          "additions": 15,
+          "deletions": 10,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/distributed_runtime/vlm_master.cpp",
+          "additions": 57,
+          "deletions": 75,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/distributed_runtime/vlm_master.h",
+          "additions": 0,
+          "deletions": 3,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/model/causal_lm.h",
+          "additions": 7,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/model/model_traits.h",
+          "additions": 9,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/request/vlm_request_factory.cpp",
+          "additions": 120,
+          "deletions": 60,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/request/vlm_request_factory.h",
+          "additions": 23,
+          "deletions": 6,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/decoder_worker_impl.cpp",
+          "additions": 13,
+          "deletions": 32,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/embed_vlm_worker_impl.cpp",
+          "additions": 2,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/vlm_worker_impl.cpp",
+          "additions": 51,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/vlm_worker_impl.h",
+          "additions": 4,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/worker.cpp",
+          "additions": 3,
+          "deletions": 8,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/models/llm/deepseek_v4.h",
+          "additions": 2,
+          "deletions": 0,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/pybind/bind.cpp",
+          "additions": 24,
+          "deletions": 32,
+          "module": "xllm/pybind"
+        }
+      ],
+      "tags": [
+        "refactor",
+        "graph-runtime",
+        "medium-risk",
+        "affects-ascend"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/b87e2f4dfbb906396926112525d08db8914a5db8"
+    },
+    {
+      "sha": "0d7c2c23d44a0abc602acc4940bcdf840a8ffe58",
+      "parents": [
+        "e499eb475b697a48769f50ad501015e2dfc84643"
+      ],
+      "pr": "3282",
+      "date": "2026-12-29T15:10:02+08:00",
+      "dateKey": "2026-12-29",
+      "author": {
+        "name": "Xu Zhang",
+        "email": "45782417+XuZhang99@users.noreply.github.com"
+      },
+      "title": "refactor: share decoder rpc execution and preserve offline and gateway inputs. (#3282)",
+      "type": "refactor",
+      "module": "Graph / Runtime",
+      "additions": 709,
+      "deletions": 639,
+      "filesChanged": 24,
+      "files": [
+        {
+          "filename": "setup.py",
+          "additions": 1,
+          "deletions": 0,
+          "module": "setup.py"
+        },
+        {
+          "filename": "tests/core/distributed_runtime/worker_service_test.cpp",
+          "additions": 1,
+          "deletions": 1,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/framework/request/vlm_request_factory_test.cpp",
+          "additions": 32,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/python/test_pybind_offline_api.py",
+          "additions": 137,
+          "deletions": 0,
+          "module": "tests/python"
+        },
+        {
+          "filename": "xllm-service/tests/xllm_service/common/call_data_test.cpp",
+          "additions": 23,
+          "deletions": 0,
+          "module": "xllm-service/tests"
+        },
+        {
+          "filename": "xllm-service/tests/xllm_service/scheduler/request_admission_test.cpp",
+          "additions": 27,
+          "deletions": 0,
+          "module": "xllm-service/tests"
+        },
+        {
+          "filename": "xllm-service/xllm_service/common/call_data.h",
+          "additions": 9,
+          "deletions": 0,
+          "module": "xllm-service/xllm_service"
+        },
+        {
+          "filename": "xllm-service/xllm_service/http_service/service.cpp",
+          "additions": 10,
+          "deletions": 14,
+          "module": "xllm-service/xllm_service"
+        },
+        {
+          "filename": "xllm-service/xllm_service/scheduler/scheduler.cpp",
+          "additions": 5,
+          "deletions": 5,
+          "module": "xllm-service/xllm_service"
+        },
+        {
+          "filename": "xllm/api_service/chat_service_impl.cpp",
+          "additions": 15,
+          "deletions": 2,
+          "module": "xllm/api_service"
+        },
+        {
+          "filename": "xllm/api_service/completion_service_impl.cpp",
+          "additions": 1,
+          "deletions": 1,
+          "module": "xllm/api_service"
+        },
+        {
+          "filename": "xllm/api_service/generation_master.h",
+          "additions": 1,
+          "deletions": 1,
+          "module": "xllm/api_service"
+        },
+        {
+          "filename": "xllm/core/distributed_runtime/llm_master.cpp",
+          "additions": 7,
+          "deletions": 15,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/distributed_runtime/vlm_master.cpp",
+          "additions": 8,
+          "deletions": 13,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/distributed_runtime/worker_server.cpp",
+          "additions": 2,
+          "deletions": 5,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/distributed_runtime/worker_service.cpp",
+          "additions": 81,
+          "deletions": 219,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/distributed_runtime/worker_service.h",
+          "additions": 18,
+          "deletions": 13,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/util/shared_memory_manager.cpp",
+          "additions": 0,
+          "deletions": 18,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/util/shared_memory_manager.h",
+          "additions": 0,
+          "deletions": 2,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/pybind/bind.cpp",
+          "additions": 171,
+          "deletions": 81,
+          "module": "xllm/pybind"
+        },
+        {
+          "filename": "xllm/pybind/embedding.py",
+          "additions": 4,
+          "deletions": 15,
+          "module": "xllm/pybind"
+        },
+        {
+          "filename": "xllm/pybind/llm.py",
+          "additions": 5,
+          "deletions": 125,
+          "module": "xllm/pybind"
+        },
+        {
+          "filename": "xllm/pybind/offline.py",
+          "additions": 146,
+          "deletions": 0,
+          "module": "xllm/pybind"
+        },
+        {
+          "filename": "xllm/pybind/vlm.py",
+          "additions": 5,
+          "deletions": 109,
+          "module": "xllm/pybind"
+        }
+      ],
+      "tags": [
+        "refactor",
+        "graph-runtime",
+        "high-risk",
+        "affects-ascend"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/0d7c2c23d44a0abc602acc4940bcdf840a8ffe58"
+    },
+    {
+      "sha": "e499eb475b697a48769f50ad501015e2dfc84643",
+      "parents": [
+        "4a1ed540da5e526493a31e949640e49674785735"
+      ],
+      "pr": "3281",
+      "date": "2026-12-29T12:59:03+08:00",
+      "dateKey": "2026-12-29",
+      "author": {
+        "name": "Tongxuan Liu",
+        "email": "tongxuan.ltx@mail.ustc.edu.cn"
+      },
+      "title": "refactor: encode cache partition bindings at the PD boundary. (#3281)",
+      "type": "performance",
+      "module": "Inference Engine",
+      "additions": 552,
+      "deletions": 317,
+      "filesChanged": 12,
+      "files": [
+        {
+          "filename": "tests/core/distributed_runtime/pd_kv_response_test.cpp",
+          "additions": 97,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/kv_cache/transfer/pd_cache_transfer_test.cpp",
+          "additions": 106,
+          "deletions": 26,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/scheduler/pd_scheduler_test.cpp",
+          "additions": 31,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "xllm/core/disaggregation/disagg_pd_connector.cpp",
+          "additions": 24,
+          "deletions": 59,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/disaggregation/pd_kv_response.cpp",
+          "additions": 120,
+          "deletions": 84,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/disaggregation/pd_kv_response.h",
+          "additions": 10,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/disaggregation/pd_service_impl.cpp",
+          "additions": 2,
+          "deletions": 9,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/batch/batch_state.cpp",
+          "additions": 1,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/request/sequence_kv_state.cpp",
+          "additions": 24,
+          "deletions": 11,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/request/sequence_kv_state.h",
+          "additions": 1,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/transfer/pd_cache_transfer.cpp",
+          "additions": 108,
+          "deletions": 116,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/transfer/pd_cache_transfer.h",
+          "additions": 28,
+          "deletions": 10,
+          "module": "xllm/core"
+        }
+      ],
+      "tags": [
+        "performance",
+        "inference-engine",
+        "medium-risk"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/e499eb475b697a48769f50ad501015e2dfc84643"
+    },
+    {
+      "sha": "4a1ed540da5e526493a31e949640e49674785735",
+      "parents": [
+        "1502bf309e97250c88444feb1da6ec3e3f344a12"
+      ],
+      "pr": "3276",
+      "date": "2026-12-29T12:23:03+08:00",
+      "dateKey": "2026-12-29",
+      "author": {
+        "name": "Xu Zhang",
+        "email": "45782417+XuZhang99@users.noreply.github.com"
+      },
+      "title": "feat: align deployment and embedding support for text decoders. (#3276)",
+      "type": "feature",
+      "module": "Graph / Runtime",
+      "additions": 204,
+      "deletions": 81,
+      "filesChanged": 32,
+      "files": [
+        {
+          "filename": "docs/src/content/docs/en/features/virtual_memory.md",
+          "additions": 2,
+          "deletions": 2,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/zh/features/virtual_memory.md",
+          "additions": 2,
+          "deletions": 2,
+          "module": "docs/src"
+        },
+        {
+          "filename": "tests/core/distributed_runtime/runtime_options_creator_test.cpp",
+          "additions": 15,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/framework/causal_lm_test.cpp",
+          "additions": 17,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/framework/parallel_state/mlu_cp_capability_test.cpp",
+          "additions": 3,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/framework/parallel_state/npu_cp_capability_test.cpp",
+          "additions": 25,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/scheduler/profile/profile_graph_warmup_test.cpp",
+          "additions": 19,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/python/test_qwen3_pooler.py",
+          "additions": 10,
+          "deletions": 0,
+          "module": "tests/python"
+        },
+        {
+          "filename": "xllm/CMakeLists.txt",
+          "additions": 3,
+          "deletions": 0,
+          "module": "xllm/CMakeLists.txt"
+        },
+        {
+          "filename": "xllm/api_service/service_impl_factory.cpp",
+          "additions": 3,
+          "deletions": 1,
+          "module": "xllm/api_service"
+        },
+        {
+          "filename": "xllm/core/common/options.cpp",
+          "additions": 8,
+          "deletions": 5,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/distributed_runtime/llm_master.cpp",
+          "additions": 1,
+          "deletions": 11,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/distributed_runtime/master.cpp",
+          "additions": 8,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/distributed_runtime/master.h",
+          "additions": 1,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/distributed_runtime/master_factory.cpp",
+          "additions": 9,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/distributed_runtime/master_manager.cpp",
+          "additions": 7,
+          "deletions": 5,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/distributed_runtime/vlm_engine.cpp",
+          "additions": 1,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/distributed_runtime/vlm_master.cpp",
+          "additions": 17,
+          "deletions": 22,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/config/parallel_config_validation.cpp",
+          "additions": 3,
+          "deletions": 2,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/model/causal_lm.h",
+          "additions": 12,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/embed_vlm_worker_impl.cpp",
+          "additions": 5,
+          "deletions": 5,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/worker_impl.cpp",
+          "additions": 0,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/scheduler/profile/profile_manager.cpp",
+          "additions": 5,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/models/llm/deepseek_v4.h",
+          "additions": 1,
+          "deletions": 2,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/llm/llm_model_base.h",
+          "additions": 7,
+          "deletions": 1,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/llm/mimo.h",
+          "additions": 1,
+          "deletions": 2,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/llm/qwen2.h",
+          "additions": 1,
+          "deletions": 2,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/llm/qwen3.h",
+          "additions": 1,
+          "deletions": 1,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/models/llm/qwen3_moe.h",
+          "additions": 1,
+          "deletions": 2,
+          "module": "xllm/models"
+        },
+        {
+          "filename": "xllm/python/models/qwen3.py",
+          "additions": 4,
+          "deletions": 2,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/server/CMakeLists.txt",
+          "additions": 0,
+          "deletions": 2,
+          "module": "xllm/server"
+        },
+        {
+          "filename": "xllm/server/server_startup.cpp",
+          "additions": 12,
+          "deletions": 10,
+          "module": "xllm/server"
+        }
+      ],
+      "tags": [
+        "feature",
+        "graph-runtime",
+        "high-risk",
+        "affects-ascend"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/4a1ed540da5e526493a31e949640e49674785735"
+    },
+    {
+      "sha": "1502bf309e97250c88444feb1da6ec3e3f344a12",
+      "parents": [
+        "b193369e33f95be66f866a704ad29cdd104ead3b"
+      ],
+      "pr": "3275",
+      "date": "2026-12-29T11:28:21+08:00",
+      "dateKey": "2026-12-29",
+      "author": {
+        "name": "9wutong",
+        "email": "112637507+9wutong@users.noreply.github.com"
+      },
+      "title": "perf: limit fused QK norm and RoPE to one row for single-token NPU decode. (#3275)",
+      "type": "performance",
+      "module": "Graph / Runtime",
+      "additions": 11,
+      "deletions": 4,
+      "filesChanged": 1,
+      "files": [
+        {
+          "filename": "xllm-kernel/python/xllm_kernel/ops/positional_encoding/_triton/_rope.py",
+          "additions": 11,
+          "deletions": 4,
+          "module": "xllm-kernel/python"
+        }
+      ],
+      "tags": [
+        "performance",
+        "graph-runtime",
+        "affects-ascend"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/1502bf309e97250c88444feb1da6ec3e3f344a12"
+    },
     {
       "sha": "b193369e33f95be66f866a704ad29cdd104ead3b",
       "parents": [
