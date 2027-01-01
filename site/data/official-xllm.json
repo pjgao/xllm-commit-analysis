@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T22:55:33.420Z",
+  "generatedAt": "2027-01-01T22:58:57.244Z",
   "repo": {
     "id": "xllm",
     "name": "xllm",
@@ -8,27 +8,27 @@
     "ref": "main"
   },
   "summary": {
-    "commits": 2768,
+    "commits": 2774,
     "contributors": 137,
-    "additions": 1845995,
-    "deletions": 844946,
-    "filesChanged": 48873,
+    "additions": 1849940,
+    "deletions": 846235,
+    "filesChanged": 49000,
     "firstDate": "2025-08-23",
-    "latestDate": "2026-12-31",
+    "latestDate": "2027-01-01",
     "topAuthors": [
       {
         "name": "Tongxuan Liu",
-        "commits": 529,
-        "additions": 240516,
-        "deletions": 148134,
-        "files": 8650
+        "commits": 533,
+        "additions": 242805,
+        "deletions": 148541,
+        "files": 8721
       },
       {
         "name": "Xu Zhang",
-        "commits": 346,
-        "additions": 431551,
-        "deletions": 298374,
-        "files": 8392
+        "commits": 348,
+        "additions": 433207,
+        "deletions": 299256,
+        "files": 8448
       },
       {
         "name": "xllm-org",
@@ -104,11 +104,11 @@
     "topModules": [
       {
         "key": "Graph / Runtime",
-        "count": 946
+        "count": 950
       },
       {
         "key": "Inference Engine",
-        "count": 319
+        "count": 320
       },
       {
         "key": "Spec Decode",
@@ -158,15 +158,15 @@
       },
       {
         "key": "bugfix",
-        "count": 698
+        "count": 699
       },
       {
         "key": "refactor",
-        "count": 616
+        "count": 617
       },
       {
         "key": "performance",
-        "count": 518
+        "count": 521
       },
       {
         "key": "test",
@@ -174,7 +174,7 @@
       },
       {
         "key": "other",
-        "count": 53
+        "count": 54
       },
       {
         "key": "chore",
@@ -585,7 +585,8 @@
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
   ],
   "dailySummaries": {
     "2026-06-24": {
@@ -1494,6 +1495,933 @@
     }
   },
   "commits": [
+    {
+      "sha": "aedcbdd3ec295535dc2dab2c6cc650b5845e1ad0",
+      "parents": [
+        "19e67158fd164b970c02f24822a9514017a14a68"
+      ],
+      "pr": "3319",
+      "date": "2027-01-01T18:10:00+08:00",
+      "dateKey": "2027-01-01",
+      "author": {
+        "name": "Tongxuan Liu",
+        "email": "tongxuan.ltx@mail.ustc.edu.cn"
+      },
+      "title": "feat: restore grouped source checkpoints from host memory. (#3319)",
+      "type": "bugfix",
+      "module": "Graph / Runtime",
+      "additions": 698,
+      "deletions": 162,
+      "filesChanged": 23,
+      "files": [
+        {
+          "filename": "tests/core/common/options_test.cpp",
+          "additions": 16,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/framework/batch/batch_test.cpp",
+          "additions": 47,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/framework/block/cache_tier_manager_test.cpp",
+          "additions": 110,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/kv_cache/storage/kv_cache_test.cpp",
+          "additions": 76,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/kv_cache/transfer/hierarchy_kv_transfer_test.cpp",
+          "additions": 104,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/python/test_deepseek_v41_model.py",
+          "additions": 34,
+          "deletions": 0,
+          "module": "tests/python"
+        },
+        {
+          "filename": "xllm/core/common/options.cpp",
+          "additions": 4,
+          "deletions": 3,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/distributed_runtime/llm_engine.cpp",
+          "additions": 1,
+          "deletions": 2,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/batch/forward_input_builder.cpp",
+          "additions": 25,
+          "deletions": 12,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/block/composite_block_manager.cpp",
+          "additions": 18,
+          "deletions": 14,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/connector/host_kv_connector.cpp",
+          "additions": 4,
+          "deletions": 5,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/connector/prefill_restore_batch.cpp",
+          "additions": 15,
+          "deletions": 11,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/connector/prefill_restore_batch.h",
+          "additions": 1,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/storage/deepseek_v4_kv_cache_impl.cpp",
+          "additions": 66,
+          "deletions": 53,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/storage/host_cache_layout.cpp",
+          "additions": 48,
+          "deletions": 9,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/storage/host_cache_layout.h",
+          "additions": 10,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/storage/kv_cache_create_options.cpp",
+          "additions": 3,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/storage/kv_cache_create_options.h",
+          "additions": 6,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/transfer/hierarchy_kv_transfer.cpp",
+          "additions": 78,
+          "deletions": 42,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/transfer/hierarchy_kv_transfer.h",
+          "additions": 5,
+          "deletions": 3,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/py_executor_impl.cpp",
+          "additions": 5,
+          "deletions": 2,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/python/models/deepseek_v41.py",
+          "additions": 2,
+          "deletions": 2,
+          "module": "xllm/python"
+        },
+        {
+          "filename": "xllm/python/models/deepseek_v41_engram.py",
+          "additions": 20,
+          "deletions": 3,
+          "module": "xllm/python"
+        }
+      ],
+      "tags": [
+        "bugfix",
+        "graph-runtime",
+        "high-risk",
+        "affects-ascend"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/aedcbdd3ec295535dc2dab2c6cc650b5845e1ad0"
+    },
+    {
+      "sha": "19e67158fd164b970c02f24822a9514017a14a68",
+      "parents": [
+        "cdeb5c0a6a41bc1c2ab9bdeea4f00437a278667a"
+      ],
+      "pr": "3308",
+      "date": "2027-01-01T17:49:35+08:00",
+      "dateKey": "2027-01-01",
+      "author": {
+        "name": "Xu Zhang",
+        "email": "45782417+XuZhang99@users.noreply.github.com"
+      },
+      "title": "refactor: split DiT flags by domain in xllm-omni. (#3308)",
+      "type": "refactor",
+      "module": "Graph / Runtime",
+      "additions": 1622,
+      "deletions": 841,
+      "filesChanged": 55,
+      "files": [
+        {
+          "filename": "docs/src/content/docs/en/cli_reference.md",
+          "additions": 51,
+          "deletions": 14,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/en/cookbook/diffusion_models/minimax/minimax_h3.md",
+          "additions": 3,
+          "deletions": 3,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/en/dev_guide/dit_architecture.md",
+          "additions": 1,
+          "deletions": 1,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/zh/cli_reference.md",
+          "additions": 51,
+          "deletions": 14,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/zh/cookbook/diffusion_models/minimax/minimax_h3.md",
+          "additions": 3,
+          "deletions": 3,
+          "module": "docs/src"
+        },
+        {
+          "filename": "docs/src/content/docs/zh/dev_guide/dit_architecture.md",
+          "additions": 1,
+          "deletions": 1,
+          "module": "docs/src"
+        },
+        {
+          "filename": "xllm-omni/api_service/generation_service.cpp",
+          "additions": 2,
+          "deletions": 2,
+          "module": "xllm-omni/api_service"
+        },
+        {
+          "filename": "xllm-omni/api_service/video_jobs_service.cpp",
+          "additions": 4,
+          "deletions": 4,
+          "module": "xllm-omni/api_service"
+        },
+        {
+          "filename": "xllm-omni/api_service/video_request_adapter.cpp",
+          "additions": 13,
+          "deletions": 11,
+          "module": "xllm-omni/api_service"
+        },
+        {
+          "filename": "xllm-omni/apps/comfyui/README.md",
+          "additions": 1,
+          "deletions": 1,
+          "module": "xllm-omni/apps"
+        },
+        {
+          "filename": "xllm-omni/core/distributed_runtime/dit_engine.cpp",
+          "additions": 9,
+          "deletions": 8,
+          "module": "xllm-omni/core"
+        },
+        {
+          "filename": "xllm-omni/core/distributed_runtime/dit_master.cpp",
+          "additions": 14,
+          "deletions": 11,
+          "module": "xllm-omni/core"
+        },
+        {
+          "filename": "xllm-omni/core/framework/config/CMakeLists.txt",
+          "additions": 14,
+          "deletions": 2,
+          "module": "xllm-omni/core"
+        },
+        {
+          "filename": "xllm-omni/core/framework/config/cache_dit_options.cpp",
+          "additions": 84,
+          "deletions": 0,
+          "module": "xllm-omni/core"
+        },
+        {
+          "filename": "xllm-omni/core/framework/config/cache_dit_options.h",
+          "additions": 50,
+          "deletions": 0,
+          "module": "xllm-omni/core"
+        },
+        {
+          "filename": "xllm-omni/core/framework/config/config_utils.cpp",
+          "additions": 77,
+          "deletions": 0,
+          "module": "xllm-omni/core"
+        },
+        {
+          "filename": "xllm-omni/core/framework/config/config_utils.h",
+          "additions": 31,
+          "deletions": 0,
+          "module": "xllm-omni/core"
+        },
+        {
+          "filename": "xllm-omni/core/framework/config/dit_config.cpp",
+          "additions": 0,
+          "deletions": 381,
+          "module": "xllm-omni/core"
+        },
+        {
+          "filename": "xllm-omni/core/framework/config/dit_config.h",
+          "additions": 0,
+          "deletions": 137,
+          "module": "xllm-omni/core"
+        },
+        {
+          "filename": "xllm-omni/core/framework/config/dit_kernel_config.cpp",
+          "additions": 100,
+          "deletions": 0,
+          "module": "xllm-omni/core"
+        },
+        {
+          "filename": "xllm-omni/core/framework/config/dit_kernel_config.h",
+          "additions": 59,
+          "deletions": 0,
+          "module": "xllm-omni/core"
+        },
+        {
+          "filename": "xllm-omni/core/framework/config/dit_model_config.cpp",
+          "additions": 145,
+          "deletions": 0,
+          "module": "xllm-omni/core"
+        },
+        {
+          "filename": "xllm-omni/core/framework/config/dit_model_config.h",
+          "additions": 74,
+          "deletions": 0,
+          "module": "xllm-omni/core"
+        },
+        {
+          "filename": "xllm-omni/core/framework/config/dit_parallel_config.cpp",
+          "additions": 76,
+          "deletions": 0,
+          "module": "xllm-omni/core"
+        },
+        {
+          "filename": "xllm-omni/core/framework/config/dit_parallel_config.h",
+          "additions": 56,
+          "deletions": 0,
+          "module": "xllm-omni/core"
+        },
+        {
+          "filename": "xllm-omni/core/framework/config/dit_vae_config.cpp",
+          "additions": 96,
+          "deletions": 0,
+          "module": "xllm-omni/core"
+        },
+        {
+          "filename": "xllm-omni/core/framework/config/dit_vae_config.h",
+          "additions": 53,
+          "deletions": 0,
+          "module": "xllm-omni/core"
+        },
+        {
+          "filename": "xllm-omni/core/framework/config/dit_video_config.cpp",
+          "additions": 128,
+          "deletions": 0,
+          "module": "xllm-omni/core"
+        },
+        {
+          "filename": "xllm-omni/core/framework/config/dit_video_config.h",
+          "additions": 68,
+          "deletions": 0,
+          "module": "xllm-omni/core"
+        },
+        {
+          "filename": "xllm-omni/core/framework/model_policy/dit_model_policy.cpp",
+          "additions": 17,
+          "deletions": 12,
+          "module": "xllm-omni/core"
+        },
+        {
+          "filename": "xllm-omni/core/framework/model_policy/flux2_policy.cpp",
+          "additions": 4,
+          "deletions": 4,
+          "module": "xllm-omni/core"
+        },
+        {
+          "filename": "xllm-omni/core/framework/model_policy/flux_policy.cpp",
+          "additions": 7,
+          "deletions": 6,
+          "module": "xllm-omni/core"
+        },
+        {
+          "filename": "xllm-omni/core/framework/model_policy/minimax_h3_image_policy.cpp",
+          "additions": 2,
+          "deletions": 2,
+          "module": "xllm-omni/core"
+        },
+        {
+          "filename": "xllm-omni/core/framework/model_policy/minimax_h3_policy.cpp",
+          "additions": 35,
+          "deletions": 28,
+          "module": "xllm-omni/core"
+        },
+        {
+          "filename": "xllm-omni/core/framework/model_policy/qwen_image_edit_policy.cpp",
+          "additions": 8,
+          "deletions": 6,
+          "module": "xllm-omni/core"
+        },
+        {
+          "filename": "xllm-omni/core/framework/model_policy/wan_i2v_policy.cpp",
+          "additions": 17,
+          "deletions": 12,
+          "module": "xllm-omni/core"
+        },
+        {
+          "filename": "xllm-omni/core/framework/parallel_state/minimax_h3_ref2va_topology.h",
+          "additions": 4,
+          "deletions": 5,
+          "module": "xllm-omni/core"
+        },
+        {
+          "filename": "xllm-omni/core/framework/request/dit_request_params.cpp",
+          "additions": 7,
+          "deletions": 6,
+          "module": "xllm-omni/core"
+        },
+        {
+          "filename": "xllm-omni/core/runtime/dit_worker.cpp",
+          "additions": 6,
+          "deletions": 5,
+          "module": "xllm-omni/core"
+        },
+        {
+          "filename": "xllm-omni/entrypoints/xllm_omni.cpp",
+          "additions": 7,
+          "deletions": 9,
+          "module": "xllm-omni/entrypoints"
+        },
+        {
+          "filename": "xllm-omni/tests/CMakeLists.txt",
+          "additions": 1,
+          "deletions": 1,
+          "module": "xllm-omni/tests"
+        },
+        {
+          "filename": "xllm-omni/tests/core/framework/config/CMakeLists.txt",
+          "additions": 1,
+          "deletions": 1,
+          "module": "xllm-omni/tests"
+        },
+        {
+          "filename": "xllm-omni/tests/core/framework/config/dit_config_test.cpp",
+          "additions": 0,
+          "deletions": 79,
+          "module": "xllm-omni/tests"
+        },
+        {
+          "filename": "xllm-omni/tests/core/framework/config/dit_model_config_test.cpp",
+          "additions": 156,
+          "deletions": 0,
+          "module": "xllm-omni/tests"
+        },
+        {
+          "filename": "xllm-omni/tests/core/framework/model_loader/dit_model_loader_test.cpp",
+          "additions": 51,
+          "deletions": 34,
+          "module": "xllm-omni/tests"
+        },
+        {
+          "filename": "xllm-omni/tests/core/framework/request/dit_request_params_test.cpp",
+          "additions": 5,
+          "deletions": 5,
+          "module": "xllm-omni/tests"
+        },
+        {
+          "filename": "xllm/core/common/options.h",
+          "additions": 0,
+          "deletions": 2,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/config/config_utils.h",
+          "additions": 14,
+          "deletions": 8,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/config/help_formatter.h",
+          "additions": 10,
+          "deletions": 8,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/config/load_config.cpp",
+          "additions": 1,
+          "deletions": 2,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/config/parallel_config.cpp",
+          "additions": 0,
+          "deletions": 5,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/config/parallel_config.h",
+          "additions": 0,
+          "deletions": 3,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/entrypoints/spawn_worker/spawn_worker_server.cpp",
+          "additions": 0,
+          "deletions": 1,
+          "module": "xllm/entrypoints"
+        },
+        {
+          "filename": "xllm/server/server_startup.cpp",
+          "additions": 2,
+          "deletions": 2,
+          "module": "xllm/server"
+        },
+        {
+          "filename": "xllm/server/server_startup.h",
+          "additions": 3,
+          "deletions": 2,
+          "module": "xllm/server"
+        }
+      ],
+      "tags": [
+        "refactor",
+        "graph-runtime",
+        "high-risk",
+        "affects-ascend"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/19e67158fd164b970c02f24822a9514017a14a68"
+    },
+    {
+      "sha": "cdeb5c0a6a41bc1c2ab9bdeea4f00437a278667a",
+      "parents": [
+        "82f285475ceae679e1dc65c8e003a86981d05887"
+      ],
+      "pr": "3317",
+      "date": "2027-01-01T17:48:56+08:00",
+      "dateKey": "2027-01-01",
+      "author": {
+        "name": "Xu Zhang",
+        "email": "45782417+XuZhang99@users.noreply.github.com"
+      },
+      "title": "docs: streamline the pull request template. (#3317)",
+      "type": "other",
+      "module": ".github/pull_request_template.md",
+      "additions": 34,
+      "deletions": 41,
+      "filesChanged": 1,
+      "files": [
+        {
+          "filename": ".github/pull_request_template.md",
+          "additions": 34,
+          "deletions": 41,
+          "module": ".github/pull_request_template.md"
+        }
+      ],
+      "tags": [
+        "other",
+        "github-pull-request-template-md"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/cdeb5c0a6a41bc1c2ab9bdeea4f00437a278667a"
+    },
+    {
+      "sha": "82f285475ceae679e1dc65c8e003a86981d05887",
+      "parents": [
+        "7c6d8bb949a1fb80169f20b891f0d677c4544f44"
+      ],
+      "pr": "3316",
+      "date": "2027-01-01T14:53:18+08:00",
+      "dateKey": "2027-01-01",
+      "author": {
+        "name": "Tongxuan Liu",
+        "email": "tongxuan.ltx@mail.ustc.edu.cn"
+      },
+      "title": "feat: negotiate versioned cache partition manifests. (#3316)",
+      "type": "performance",
+      "module": "Graph / Runtime",
+      "additions": 747,
+      "deletions": 101,
+      "filesChanged": 17,
+      "files": [
+        {
+          "filename": "tests/core/kv_cache/transfer/mooncake_kv_transfer_test.cpp",
+          "additions": 101,
+          "deletions": 14,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/kv_cache/transfer/reshard_planner_test.cpp",
+          "additions": 120,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/layout/cache_allocation_row.h",
+          "additions": 1,
+          "deletions": 10,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/layout/cache_layout_types.h",
+          "additions": 29,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/layout/model_cache_layout.cpp",
+          "additions": 4,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/layout/model_cache_layout.h",
+          "additions": 0,
+          "deletions": 13,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/transfer/cache_layout.cpp",
+          "additions": 284,
+          "deletions": 13,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/transfer/cache_layout.h",
+          "additions": 33,
+          "deletions": 3,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/transfer/kv_transfer.h",
+          "additions": 2,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/transfer/mooncake_kv_transfer.cpp",
+          "additions": 40,
+          "deletions": 3,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/transfer/mooncake_kv_transfer.h",
+          "additions": 3,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/transfer/mooncake_kv_transfer_engine.cpp",
+          "additions": 49,
+          "deletions": 11,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/transfer/mooncake_kv_transfer_engine.h",
+          "additions": 3,
+          "deletions": 2,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/transfer/reshard_planner.cpp",
+          "additions": 11,
+          "deletions": 18,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/draft_model_spec_worker_impl.cpp",
+          "additions": 0,
+          "deletions": 8,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/worker_impl.cpp",
+          "additions": 33,
+          "deletions": 2,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/proto/mooncake_transfer_engine.proto",
+          "additions": 34,
+          "deletions": 2,
+          "module": "xllm/proto"
+        }
+      ],
+      "tags": [
+        "performance",
+        "graph-runtime",
+        "medium-risk",
+        "affects-ascend"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/82f285475ceae679e1dc65c8e003a86981d05887"
+    },
+    {
+      "sha": "7c6d8bb949a1fb80169f20b891f0d677c4544f44",
+      "parents": [
+        "436e06d130b170612299d4ff2a68638ef1320ea6"
+      ],
+      "pr": "3315",
+      "date": "2027-01-01T14:02:59+08:00",
+      "dateKey": "2027-01-01",
+      "author": {
+        "name": "Tongxuan Liu",
+        "email": "tongxuan.ltx@mail.ustc.edu.cn"
+      },
+      "title": "feat: map packed MLA cache rows without duplicate charges. (#3315)",
+      "type": "performance",
+      "module": "Inference Engine",
+      "additions": 367,
+      "deletions": 56,
+      "filesChanged": 15,
+      "files": [
+        {
+          "filename": "tests/core/distributed_runtime/kv_capacity_planner_test.cpp",
+          "additions": 86,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/distributed_runtime/vmm_cache_execution_test.cpp",
+          "additions": 97,
+          "deletions": 3,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/kv_cache/storage/vmm_kv_registry_test.cpp",
+          "additions": 55,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "xllm/core/distributed_runtime/kv_capacity_planner.cpp",
+          "additions": 30,
+          "deletions": 5,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/block/composite_block_manager.cpp",
+          "additions": 3,
+          "deletions": 2,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/layout/vmm_kv_layout.cpp",
+          "additions": 32,
+          "deletions": 15,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/layout/vmm_kv_layout.h",
+          "additions": 2,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/manager/kv_cache_manager_factory.cpp",
+          "additions": 1,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/storage/kv_cache.cpp",
+          "additions": 7,
+          "deletions": 5,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/storage/kv_cache_tensor_factory.cpp",
+          "additions": 5,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/storage/vmm_kv_regions.cpp",
+          "additions": 30,
+          "deletions": 18,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/storage/vmm_kv_regions.h",
+          "additions": 2,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/storage/vmm_kv_registry.cpp",
+          "additions": 6,
+          "deletions": 2,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/storage/vmm_kv_registry.h",
+          "additions": 3,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/kv_cache/storage/vmm_kv_tensor_allocator.cpp",
+          "additions": 8,
+          "deletions": 2,
+          "module": "xllm/core"
+        }
+      ],
+      "tags": [
+        "performance",
+        "inference-engine",
+        "medium-risk"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/7c6d8bb949a1fb80169f20b891f0d677c4544f44"
+    },
+    {
+      "sha": "436e06d130b170612299d4ff2a68638ef1320ea6",
+      "parents": [
+        "c8e562edcb4e9c7173771ccc7520589cd52226e4"
+      ],
+      "pr": "3314",
+      "date": "2027-01-01T13:10:14+08:00",
+      "dateKey": "2027-01-01",
+      "author": {
+        "name": "Tongxuan Liu",
+        "email": "tongxuan.ltx@mail.ustc.edu.cn"
+      },
+      "title": "feat: share virtual memory budgets across weights and cache state. (#3314)",
+      "type": "performance",
+      "module": "Graph / Runtime",
+      "additions": 477,
+      "deletions": 88,
+      "filesChanged": 16,
+      "files": [
+        {
+          "filename": "tests/core/distributed_runtime/distributed_vmm_coordinator_test.cpp",
+          "additions": 73,
+          "deletions": 3,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/distributed_runtime/distributed_vmm_coordinator_test_peer.h",
+          "additions": 33,
+          "deletions": 0,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/distributed_runtime/kv_capacity_planner_test.cpp",
+          "additions": 7,
+          "deletions": 5,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/distributed_runtime/model_residency_coordinator_test.cpp",
+          "additions": 185,
+          "deletions": 16,
+          "module": "tests/core"
+        },
+        {
+          "filename": "tests/core/distributed_runtime/vmm_cache_execution_test.cpp",
+          "additions": 80,
+          "deletions": 28,
+          "module": "tests/core"
+        },
+        {
+          "filename": "xllm/core/distributed_runtime/distributed_vmm_coordinator.cpp",
+          "additions": 48,
+          "deletions": 20,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/distributed_runtime/distributed_vmm_coordinator.h",
+          "additions": 2,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/distributed_runtime/kv_capacity_planner.cpp",
+          "additions": 13,
+          "deletions": 8,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/distributed_runtime/worker_memory_client.cpp",
+          "additions": 4,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/distributed_runtime/worker_memory_client.h",
+          "additions": 1,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/distributed_runtime/worker_memory_service.cpp",
+          "additions": 1,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/allocator/virtual_memory/physical_page_pool.cpp",
+          "additions": 9,
+          "deletions": 1,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/framework/allocator/virtual_memory/physical_page_pool.h",
+          "additions": 12,
+          "deletions": 2,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/worker_memory_resources.cpp",
+          "additions": 6,
+          "deletions": 4,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/core/runtime/worker_memory_resources.h",
+          "additions": 1,
+          "deletions": 0,
+          "module": "xllm/core"
+        },
+        {
+          "filename": "xllm/proto/model_memory_dist.proto",
+          "additions": 2,
+          "deletions": 0,
+          "module": "xllm/proto"
+        }
+      ],
+      "tags": [
+        "performance",
+        "graph-runtime",
+        "medium-risk",
+        "affects-ascend"
+      ],
+      "url": "https://github.com/jd-opensource/xllm/commit/436e06d130b170612299d4ff2a68638ef1320ea6"
+    },
     {
       "sha": "c8e562edcb4e9c7173771ccc7520589cd52226e4",
       "parents": [
